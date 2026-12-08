@@ -21,7 +21,7 @@
   "strat": {
     "name": "金烏の御旗",
     "kanaName": "きんうのみはた",
-    "cost": "5",
+    "cost": "4",
     "description": "【拠点】【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>拠点の弓攻撃のダメージが上がる<br>３消費：さらに一定時間ごとに拠点から接触した敵の武力を下げる波紋が発生する",
     "categories": [
       "妨害",
@@ -34,7 +34,7 @@
   "power": "9",
   "intelligentzia": "6",
   "skill": [],
-  "kabuki": "12",
+  "kabuki": "2",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=aa81472f476482f90eb15d75a91fd7cc",
     "gameWiki": "https://eiketsudb.com/card/kaneyoshi-shinnou/"

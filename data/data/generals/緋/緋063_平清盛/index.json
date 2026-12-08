@@ -22,7 +22,7 @@
     "name": "栄耀栄華",
     "kanaName": "えいようえいが",
     "cost": "7",
-    "description": "平安の味方の武力と移動速度が上がり、全ての士気を消費する。この効果は消費した士気が多いほど大きい",
+    "description": "平安の味方の武力と移動速度が上がり、全ての士気を消費する。この効果は消費した士気が多いほど大きい。さらに効果終了時に自身が撤退していない場合、自軍の士気が上がる",
     "categories": [
       "全体強化"
     ],
@@ -38,7 +38,7 @@
       "description": "コストに応じて士気が増加した状態で開戦します"
     }
   ],
-  "kabuki": "18",
+  "kabuki": "15",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=d44dd1dfece8edbd4c5469a579ab3837",
     "gameWiki": "https://eiketsudb.com/card/taira-no-kiyomori/"

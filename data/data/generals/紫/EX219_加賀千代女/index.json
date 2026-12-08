@@ -1,0 +1,52 @@
+{
+  "no": "EX219",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "ポイントショップイベント: 26/10/21〜26/11/17"
+  ],
+  "id": "b99c20502f9093f3d3a810375ce29371",
+  "detailImageId": "fbb20802b33e222eb1a28b93a3a4850e",
+  "name": "加賀千代女",
+  "kanaName": "かがのちよじょ",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "江戸･幕末",
+  "cost": "1.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "朝顔の詠歌",
+    "kanaName": "あさがおのえいか",
+    "cost": "4",
+    "description": "武力と知力が上がり、突撃を当てた敵の武力を一定時間下げる。さらにこの計略の効果中に紫の味方が計略を発動するたびに、戦場にいる紫の味方の移動速度が一定時間上がる",
+    "categories": [
+      "強化",
+      "全体強化",
+      "詠歌"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "2",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    },
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=b99c20502f9093f3d3a810375ce29371",
+    "gameWiki": "https://eiketsudb.com/card/kagano-chiyojo-ex/"
+  }
+}

@@ -22,7 +22,7 @@
     "name": "琥煌の剛弓",
     "kanaName": "ここうのごうきゅう",
     "cost": "4",
-    "description": "【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>武力と走射中の弓攻撃のダメージが上がる",
+    "description": "【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>武力と走射中の弓攻撃のダメージが上がる<br>３消費：さらに同時に弓攻撃できる部隊数が増える",
     "categories": [
       "強化",
       "琥煌"
@@ -39,7 +39,7 @@
       "description": "開戦から一定時間、武力と知力が上がります"
     }
   ],
-  "kabuki": "10",
+  "kabuki": "36",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=b2c4946bf12afd5382592fc8e0901dca",
     "gameWiki": "https://eiketsudb.com/card/bunshou/"

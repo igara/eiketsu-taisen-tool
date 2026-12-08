@@ -1,0 +1,39 @@
+{
+  "no": "EX218",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "ポイントショップイベント: 26/10/21〜26/11/17"
+  ],
+  "id": "4df5db3f0d624a0e9d3a1a7b812373d6",
+  "detailImageId": "46de8c6edc7f3ab4162da127d5c89f51",
+  "name": "ローラン",
+  "kanaName": "ローラン",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "中世",
+  "cost": "2.5",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "不滅の聖剣",
+    "kanaName": "デュランダル",
+    "cost": "5",
+    "description": "武力と移動速度が上がり、斬撃ができるまでの時間が短くなる。さらに斬撃の範囲が変化し、向いている方向に斬撃を行うようになる。さらに効果中は旋回操作の向きによって斬撃ができるまでの時間を持ち、右回りの旋回操作で斬撃を行うと横方向の斬撃を行い、左回りの旋回操作で斬撃を行うと縦方向の斬撃を行う。ただし斬撃で弾けなくなる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "9",
+  "intelligentzia": "5",
+  "skill": [],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=4df5db3f0d624a0e9d3a1a7b812373d6",
+    "gameWiki": "https://eiketsudb.com/card/roland-ex/"
+  }
+}

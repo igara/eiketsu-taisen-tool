@@ -22,9 +22,10 @@
     "name": "神速の誉れ",
     "kanaName": "しんそくのほまれ",
     "cost": "6",
-    "description": "武力と移動速度が上がり、効果終了時に自軍の士気が上がる",
+    "description": "武力と移動速度が上がり、兵力が回復する。さらに効果終了時に自軍の士気が上がる",
     "categories": [
-      "強化"
+      "強化",
+      "回復"
     ],
     "time": "知力時間",
     "range": "db0f1158a4038d7c1a1f908c8750498d"
@@ -43,7 +44,7 @@
       "description": "開戦から一定時間、武力と知力が上がります"
     }
   ],
-  "kabuki": "8",
+  "kabuki": "12",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=6add83d36b78ab7c34c908540abc58ae",
     "gameWiki": "https://eiketsudb.com/card/taira-no-morikuni/"

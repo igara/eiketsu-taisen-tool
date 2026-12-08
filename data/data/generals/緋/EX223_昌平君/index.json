@@ -1,0 +1,40 @@
+{
+  "no": "EX223",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "ポイントショップイベント: 26/11/04〜26/11/17"
+  ],
+  "id": "696860cb1fd2a4c0a6b3fe439f9bcf9c",
+  "detailImageId": "862782d80ebbfb72ae8a33649e2dda4d",
+  "name": "昌平君",
+  "kanaName": "しょうへいくん",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "春秋戦国",
+  "cost": "2.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "楚人の血盟",
+    "kanaName": "そひとのけつめい",
+    "cost": "6",
+    "description": "自身と、自身を除く最も武将コストの高い春秋戦国の味方の武力が上がる。この効果は自身を除く対象の味方の武将コストが高いほど大きい。一定以上武力が上がると、自身が突撃を敵に当てるたびに対象の味方の兵力が回復する",
+    "categories": [
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "9",
+  "intelligentzia": "6",
+  "skill": [],
+  "kabuki": "10",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=696860cb1fd2a4c0a6b3fe439f9bcf9c",
+    "gameWiki": "https://eiketsudb.com/card/shouheikun-ex/"
+  }
+}

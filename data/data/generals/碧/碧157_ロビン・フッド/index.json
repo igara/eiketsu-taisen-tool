@@ -22,7 +22,7 @@
     "name": "緑の森の義賊",
     "kanaName": "シャーウッドのぎぞく",
     "cost": "7",
-    "description": "碧の味方の武力が上がる。さらに自身の射程距離と弓攻撃のダメージが上がり、特技「忍」の効果が上がる。ただし隠密状態が解除されると兵種アクションができなくなる",
+    "description": "碧の味方の武力が上がる。さらに自身の射程距離と弓攻撃のダメージが上がり、特技「忍」の効果が上がる",
     "categories": [
       "全体強化"
     ],
@@ -43,7 +43,7 @@
       "description": "兵種に応じて移動速度が上がります"
     }
   ],
-  "kabuki": "24",
+  "kabuki": "18",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=56e97421b09e77008f61a95fabfd05b9",
     "gameWiki": "https://eiketsudb.com/card/robin-hood/"

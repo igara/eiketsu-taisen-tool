@@ -19,20 +19,27 @@
   "cost": "1.5",
   "unitType": "鉄砲隊",
   "strat": {
-    "name": "呪縛の陣",
-    "kanaName": "じゅばくのじん",
+    "name": "劇変の号令",
+    "kanaName": "げきへんのごうれい",
     "cost": "5",
-    "description": "【陣形】（発動すると陣形が出現し、その中にいる間のみ効果が発生する。陣形は同時に複数発動できない）<br>敵の移動速度を下げる",
+    "description": "【渾身】（発動時の士気が必要士気に近いほど効果が大きい）<br>紫の味方の武力が上がる。一定以上武力が上がり、対象の味方の知力が一定以上の場合、さらに武力と移動速度が上がり、兵力が徐々に回復する",
     "categories": [
-      "妨害",
-      "陣形"
+      "全体強化",
+      "回復",
+      "渾身"
     ],
     "time": "知力時間",
-    "range": "17292188368f5be2f97facc14cc393a0"
+    "range": "8321f66cceffbaf26ad51225dc717746"
   },
-  "power": "6",
-  "intelligentzia": "5",
-  "skill": [],
+  "power": "5",
+  "intelligentzia": "7",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    }
+  ],
   "kabuki": "12",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=1bc7ae73108b3ae8b8a6261fbb9c90ae",

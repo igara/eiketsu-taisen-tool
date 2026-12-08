@@ -29,20 +29,9 @@
     "time": "知力時間",
     "range": "db0f1158a4038d7c1a1f908c8750498d"
   },
-  "power": "5",
+  "power": "6",
   "intelligentzia": "5",
-  "skill": [
-    {
-      "name": "先陣",
-      "shortName": "先",
-      "description": "開戦から一定時間、武力と知力が上がります"
-    },
-    {
-      "name": "疾駆",
-      "shortName": "疾",
-      "description": "兵種に応じて移動速度が上がります"
-    }
-  ],
+  "skill": [],
   "kabuki": "0",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=f91bfaad78af83b54f78787146226c74",

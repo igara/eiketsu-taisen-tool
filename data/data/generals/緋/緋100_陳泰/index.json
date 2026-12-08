@@ -21,7 +21,7 @@
   "strat": {
     "name": "清絶の目覚め",
     "kanaName": "せいぜつのめざめ",
-    "cost": "5",
+    "cost": "4",
     "description": "戦場にいる三国志の味方部隊数が多いほど武力と移動速度が上がる。一定以上武力が上がると、さらに突撃ダメージが上がる",
     "categories": [
       "強化"
@@ -38,7 +38,7 @@
       "description": "コストに応じて流派ゲージが増加した状態で開戦します"
     }
   ],
-  "kabuki": "6",
+  "kabuki": "0",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=de4e6e1018edff38653b42a10a44db8b",
     "gameWiki": "https://eiketsudb.com/card/chen-tai/"

@@ -22,7 +22,7 @@
     "name": "援護射撃の采配",
     "kanaName": "えんごしゃげきのさいはい",
     "cost": "6",
-    "description": "碧の味方の武力が上がる。さらに鉄砲隊は射撃中でなければ、自身が射撃を行った敵に援護射撃をするようになる。援護射撃は乱戦中も射撃できる",
+    "description": "碧の味方の武力が上がり、自身の弾数の回復速度が上がる。さらに鉄砲隊は射撃中でなければ、自身が射撃を行った敵に援護射撃をするようになる。援護射撃は乱戦中も射撃できる",
     "categories": [
       "全体強化"
     ],
@@ -38,7 +38,7 @@
       "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
     }
   ],
-  "kabuki": "2",
+  "kabuki": "0",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=3a8e358c289b3c7f973ec320fc2347a6",
     "gameWiki": "https://eiketsudb.com/card/matsudaira-tadayoshi/"
