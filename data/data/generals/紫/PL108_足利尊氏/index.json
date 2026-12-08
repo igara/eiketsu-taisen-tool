@@ -2,7 +2,8 @@
   "no": "PL108",
   "appear": "第5弾-PL",
   "appearPatterns": [
-    "大戦スタンプキャンペーン: 26/01/28〜26/02/10"
+    "大戦スタンプキャンペーン: 26/01/28〜26/02/10",
+    "大戦スタンプキャンペーン: 26/11/04〜26/11/17"
   ],
   "id": "47ed07df5d2c441760a1451172fa3768",
   "detailImageId": "12e7058f9a877296c1bf48c1f1a4aed3",
@@ -44,7 +45,7 @@
       "description": "兵力が一定以下になると、兵種アクションによるダメージと弾き効果を軽減します"
     }
   ],
-  "kabuki": "24",
+  "kabuki": "12",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=47ed07df5d2c441760a1451172fa3768",
     "gameWiki": "https://eiketsudb.com/card/ashikaga-takauji-nigewaka/"

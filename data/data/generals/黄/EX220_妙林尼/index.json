@@ -1,0 +1,50 @@
+{
+  "no": "EX220",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "ポイントショップイベント: 26/10/21〜26/11/17"
+  ],
+  "id": "76bb7186f6830e71b7ec70d6372a3a01",
+  "detailImageId": "3e7f479a4e1011f8f92664a9225bf5d7",
+  "name": "妙林尼",
+  "kanaName": "みょうりんに",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "2.0",
+  "unitType": "鉄砲隊",
+  "strat": {
+    "name": "死神の弾幕",
+    "kanaName": "しにがみのだんまく",
+    "cost": "7",
+    "description": "黄の味方の武力が上がる。さらに自身の弾数の回復速度が上がり、狙撃状態になるまでの時間が短くなる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "6",
+  "intelligentzia": "3",
+  "skill": [
+    {
+      "name": "狙撃",
+      "shortName": "狙",
+      "description": "同じ射撃対象を一定時間ロックオンし続けることで、コストに応じてより強力な射撃を行える狙撃状態になります"
+    },
+    {
+      "name": "黄熾",
+      "shortName": "黄",
+      "description": "黄熾ゲージが一定以上になると、武力と知力が上がります。黄熾ゲージは覇道の前進により増加し、時間経過で減少します"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=76bb7186f6830e71b7ec70d6372a3a01",
+    "gameWiki": "https://eiketsudb.com/card/myourinni-ex/"
+  }
+}

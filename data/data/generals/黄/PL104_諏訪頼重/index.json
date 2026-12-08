@@ -2,7 +2,8 @@
   "no": "PL104",
   "appear": "第5弾-PL",
   "appearPatterns": [
-    "大戦スタンプキャンペーン: 26/01/14〜26/01/27"
+    "大戦スタンプキャンペーン: 26/01/14〜26/01/27",
+    "大戦スタンプキャンペーン: 26/10/21〜26/11/03"
   ],
   "id": "04bdc2541a2fa0a46a75a5e300bbf19f",
   "detailImageId": "4040c72e2fbbd29b881482b7efec9f61",
@@ -39,7 +40,7 @@
       "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
     }
   ],
-  "kabuki": "0",
+  "kabuki": "40",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=04bdc2541a2fa0a46a75a5e300bbf19f",
     "gameWiki": "https://eiketsudb.com/card/suwa-yorishige-nigewaka/"

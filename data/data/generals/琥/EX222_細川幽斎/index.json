@@ -1,0 +1,53 @@
+{
+  "no": "EX222",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "ポイントショップイベント: 26/10/28〜26/11/17"
+  ],
+  "id": "8ae89d303373d8be7e795157d783b525",
+  "detailImageId": "7f78491366a2b3c49549ec7ce39f412b",
+  "name": "細川幽斎",
+  "kanaName": "ほそかわゆうさい",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "3.0",
+  "unitType": "鉄砲隊",
+  "strat": {
+    "name": "文武兼資",
+    "kanaName": "ぶんぶけんし",
+    "cost": "7",
+    "description": "【琥煌：最大消費３】琥の味方の武力が上がる<br>３消費：さらに琥煌ゲージが１以上の時、以下の短計を発動できる。ただし効果終了時に一定時間計略を使用できなくなる<br>短計・古今伝授【０．５】：対象の味方の兵力が上限を超えて回復する。ただし琥煌ゲージが減少する",
+    "categories": [
+      "全体強化",
+      "回復",
+      "琥煌",
+      "短計"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "8",
+  "intelligentzia": "10",
+  "skill": [
+    {
+      "name": "先陣",
+      "shortName": "先",
+      "description": "開戦から一定時間、武力と知力が上がります"
+    },
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "8",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=8ae89d303373d8be7e795157d783b525",
+    "gameWiki": "https://eiketsudb.com/card/hosokawa-yuusai-ex/"
+  }
+}

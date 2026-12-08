@@ -2,7 +2,8 @@
   "no": "PL107",
   "appear": "第5弾-PL",
   "appearPatterns": [
-    "大戦スタンプキャンペーン: 26/01/28〜26/02/10"
+    "大戦スタンプキャンペーン: 26/01/28〜26/02/10",
+    "大戦スタンプキャンペーン: 26/11/04〜26/11/17"
   ],
   "id": "fd0cc2437ead6b905ce8b6db522df073",
   "detailImageId": "cd8708ea1003280c6e971efc31ac5476",
@@ -37,7 +38,7 @@
       "description": "コストに応じて流派ゲージが増加した状態で開戦します"
     }
   ],
-  "kabuki": "12",
+  "kabuki": "18",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=fd0cc2437ead6b905ce8b6db522df073",
     "gameWiki": "https://eiketsudb.com/card/fubuki-nigewaka/"

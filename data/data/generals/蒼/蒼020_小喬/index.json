@@ -19,18 +19,20 @@
   "cost": "1.0",
   "unitType": "槍兵",
   "strat": {
-    "name": "浄化の計",
-    "kanaName": "じょうかのけい",
+    "name": "名花の聖域",
+    "kanaName": "めいかのせいいき",
     "cost": "3",
-    "description": "味方にかかっている敵の計略効果を消す",
+    "description": "【拠点】（発動すると弓攻撃を行う拠点が設置される。拠点は同時に複数設置できず、耐久力が０になると破壊される）<br>一定時間ごとに拠点から接触した味方の知力が上がり、味方にかかっている敵の計略効果を消す波紋が発生する",
     "categories": [
-      "回復"
+      "全体強化",
+      "回復",
+      "拠点"
     ],
     "time": "一瞬",
-    "range": "e69fed059e9750ea4e334d2b855b052f"
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
   },
   "power": "2",
-  "intelligentzia": "2",
+  "intelligentzia": "5",
   "skill": [
     {
       "name": "技巧",
