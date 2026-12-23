@@ -1,0 +1,46 @@
+{
+  "no": "碧187",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "0e0c60fe511f58fcfb68810b1a76c344",
+  "detailImageId": "fb5616163a1b91053c1aeb7fcc6e4310",
+  "name": "松平忠直",
+  "kanaName": "まつだいらただなお",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "戦国",
+  "cost": "2.5",
+  "unitType": "鉄砲隊",
+  "strat": {
+    "name": "血狂の強弾",
+    "kanaName": "ちぐるいのきょうだん",
+    "cost": "5",
+    "description": "武力と射程距離が上がり、特技「狙撃」の効果が上がる。さらに狙撃状態になるまでの時間が短くなる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "9",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "狙撃",
+      "shortName": "狙",
+      "description": "同じ射撃対象を一定時間ロックオンし続けることで、コストに応じてより強力な射撃を行える狙撃状態になります"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=0e0c60fe511f58fcfb68810b1a76c344",
+    "gameWiki": "https://eiketsudb.com/card/matsudaira-tadanao/"
+  }
+}

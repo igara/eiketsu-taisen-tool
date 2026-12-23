@@ -1,0 +1,46 @@
+{
+  "no": "琥126",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "e3acc716e4ead3d09701fc743d08e666",
+  "detailImageId": "7c1119614f4f530129f8a18e232db5ca",
+  "name": "大石良金",
+  "kanaName": "おおいしよしかね",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "江戸･幕末",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "主税梅",
+    "kanaName": "ちからうめ",
+    "cost": "4",
+    "description": "武力が上がる。琥煌ゲージが１の場合、さらに武力と乱戦中の攻撃速度が上がる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "7",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=e3acc716e4ead3d09701fc743d08e666",
+    "gameWiki": "https://eiketsudb.com/card/ooishi-yoshikane/"
+  }
+}

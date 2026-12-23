@@ -1,0 +1,46 @@
+{
+  "no": "紫151",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "969b22717c5585e323ec1fd8eee95a42",
+  "detailImageId": "e85ef93486f207b1c4a7a54e97bd44db",
+  "name": "悪路王",
+  "kanaName": "あくろおう",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "平安",
+  "cost": "3.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "鬼韻生動",
+    "kanaName": "きいんせいどう",
+    "cost": "6",
+    "description": "紫の味方の武力が上がる。特技「鬼」を持つ味方であれば、さらに武力と乱戦中の攻撃速度が上がり、特技「鬼」が常に発動する",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "9",
+  "intelligentzia": "7",
+  "skill": [
+    {
+      "name": "鬼",
+      "shortName": "鬼",
+      "description": "兵力が一定以下になると、兵種アクションによるダメージと弾き効果を軽減します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=969b22717c5585e323ec1fd8eee95a42",
+    "gameWiki": "https://eiketsudb.com/card/akuro-ou/"
+  }
+}

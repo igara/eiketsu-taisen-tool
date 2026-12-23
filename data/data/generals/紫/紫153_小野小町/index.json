@@ -1,0 +1,52 @@
+{
+  "no": "紫153",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "8bd31a83c033a2f7835c8af85ef8fd12",
+  "detailImageId": "2a46823021471e33530e514f169da0cc",
+  "name": "小野小町",
+  "kanaName": "おののこまち",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "平安",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "夢幻小町伝説",
+    "kanaName": "むげんこまちでんせつ",
+    "cost": "3",
+    "description": "紫の味方の武力が上がる。さらに発動中の自軍の計略【詠歌】の数に応じて効果が追加されていく<br>１個：さらに兵力が回復する<br>２個：さらに武力と移動速度が上がる<br>３個以上：さらに武力が上がる",
+    "categories": [
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "7",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=8bd31a83c033a2f7835c8af85ef8fd12",
+    "gameWiki": "https://eiketsudb.com/card/ono-nokomachi/"
+  }
+}

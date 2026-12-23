@@ -1,0 +1,48 @@
+{
+  "no": "EX229",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "2d09fd35fc5383dd6330694d31e581c9",
+  "detailImageId": "b61b7dabe16969caa1f4b2e8a190d972",
+  "name": "今川氏親",
+  "kanaName": "いまがわうじちか",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "戦国",
+  "cost": "2.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "龍王の大戦火",
+    "kanaName": "りゅうおうのだいせんか",
+    "cost": "6",
+    "description": "【拠点】【渾身】（発動時の士気が必要士気に近いほど効果が大きい）<br>武力が上がる。一定以上武力が上がると、さらに一定時間ごとに波紋が発生する拠点を設置する。この波紋に接触した紫の味方の武力が上がり、敵を撃破するたびに拠点の耐久力が回復する",
+    "categories": [
+      "強化",
+      "全体強化",
+      "渾身",
+      "拠点"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "18",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=2d09fd35fc5383dd6330694d31e581c9",
+    "gameWiki": "https://eiketsudb.com/card/imagawa-ujichika-ex/"
+  }
+}

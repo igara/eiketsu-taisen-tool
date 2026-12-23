@@ -1,0 +1,47 @@
+{
+  "no": "琥134",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "6fd9c67d6509bc3db460038544f6c51a",
+  "detailImageId": "58b8a9c2c877990d8729807994b58175",
+  "name": "塙団右衛門",
+  "kanaName": "ばんだんえもん",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "2.0",
+  "unitType": "鉄砲隊",
+  "strat": {
+    "name": "琥煌の双銃",
+    "kanaName": "ここうのそうじゅう",
+    "cost": "4",
+    "description": "【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>武力が上がり、同時に射撃できる部隊数が増える",
+    "categories": [
+      "強化",
+      "琥煌"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "2",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=6fd9c67d6509bc3db460038544f6c51a",
+    "gameWiki": "https://eiketsudb.com/card/ban-danemon/"
+  }
+}

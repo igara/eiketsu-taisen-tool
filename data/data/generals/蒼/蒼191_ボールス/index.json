@@ -1,0 +1,40 @@
+{
+  "no": "蒼191",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "58a8c8de0afaf34906dcb010077fe565",
+  "detailImageId": "11fc7e7889136348346c75a04caba88f",
+  "name": "ボールス",
+  "kanaName": "ボールス",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "中世",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "貫徹の目覚め",
+    "kanaName": "かんてつのめざめ",
+    "cost": "3",
+    "description": "戦場にいる蒼の味方の武力の最大値が大きいほど武力が上がる。一定以上武力が上がると、さらに全方向に槍の無敵攻撃を行い、槍の無敵攻撃のダメージが上がる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "6",
+  "intelligentzia": "3",
+  "skill": [],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=58a8c8de0afaf34906dcb010077fe565",
+    "gameWiki": "https://eiketsudb.com/card/bors/"
+  }
+}

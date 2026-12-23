@@ -1,0 +1,48 @@
+{
+  "no": "碧186",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "3ca52265a985d7c007c96ef509fe2852",
+  "detailImageId": "2eb93fa0d1437f6a01bb612630de5e7a",
+  "name": "張翼",
+  "kanaName": "ちょうよく",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "八つ裂き車輪兵",
+    "kanaName": "やつざきしゃりんへい",
+    "cost": "4",
+    "description": "【拠点】（発動すると弓攻撃を行う拠点が設置される。拠点は同時に複数設置できず、耐久力が０になると破壊される）<br>発動時に拠点から自身の向いている方向に強制的に移動する召喚兵「車輪兵」が出現する。さらに武力が上がる。ただし召喚兵は同時に複数出現せず、自軍の武将登録数が一定以上の場合、召喚兵は出現しない",
+    "categories": [
+      "強化",
+      "特殊",
+      "拠点"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=3ca52265a985d7c007c96ef509fe2852",
+    "gameWiki": "https://eiketsudb.com/card/zhang-yi/"
+  }
+}

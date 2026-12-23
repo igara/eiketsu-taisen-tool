@@ -1,0 +1,52 @@
+{
+  "no": "黄075",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "bd83833db709b856e3bb82ea80514c91",
+  "detailImageId": "f5793f4a77b631307f9394227dcfa1c3",
+  "name": "宇喜也嘉",
+  "kanaName": "おぎやか",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "月光の祈り",
+    "kanaName": "げっこうのいのり",
+    "cost": "5",
+    "description": "最も武力の高い黄の味方の武力と乱戦中の攻撃速度が上がる。２コストの味方であれば、さらに武力が上がり、兵力が回復する",
+    "categories": [
+      "強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "d33f30c325956b1f6363fb6ab0e8f973"
+  },
+  "power": "4",
+  "intelligentzia": "3",
+  "skill": [
+    {
+      "name": "槍術",
+      "shortName": "槍",
+      "description": "コストに応じて槍が長くなり、槍撃ダメージが上がります"
+    },
+    {
+      "name": "黄熾",
+      "shortName": "黄",
+      "description": "黄熾ゲージが一定以上になると、武力と知力が上がります。黄熾ゲージは覇道の前進により増加し、時間経過で減少します"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=bd83833db709b856e3bb82ea80514c91",
+    "gameWiki": "https://eiketsudb.com/card/ogiyaka/"
+  }
+}

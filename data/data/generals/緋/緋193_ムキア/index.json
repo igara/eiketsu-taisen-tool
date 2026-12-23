@@ -1,0 +1,52 @@
+{
+  "no": "緋193",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "dc453434f4dd39a44056608f3d2b9b02",
+  "detailImageId": "26b27e3c2863a330b52569f5d41d3d2f",
+  "name": "ムキア",
+  "kanaName": "ムキア",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "古代",
+  "cost": "1.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "愛の援軍",
+    "kanaName": "あいのえんぐん",
+    "cost": "4",
+    "description": "緋の味方の兵力が徐々に回復する。さらに自身の武力が知力より高ければ対象の味方の攻城力が上がり、自身の知力が武力より高ければ対象の味方の移動速度が上がる",
+    "categories": [
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "2",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=dc453434f4dd39a44056608f3d2b9b02",
+    "gameWiki": "https://eiketsudb.com/card/mucia/"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "no": "黄074",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "da2eaa08b23dbfcecea756f18175bbbf",
+  "detailImageId": "3b42e58e632307cc232dfea90b5e7b4a",
+  "name": "アントニウス",
+  "kanaName": "アントニウス",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "古代",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "冥界神の審判",
+    "kanaName": "めいかいしんのしんぱん",
+    "cost": "5",
+    "description": "武力と移動速度と槍撃ダメージが上がり、自身にカウンターが発生する。カウンターは自身が敵を撃破するたび１になる。さらにカウンターが１の時、以下の短計を発動できる。ただし効果終了時に一定時間計略を使用できなくなる<br>短計・宣告【２】：範囲内の敵に武力によるダメージを与え、範囲先に瞬間移動する。短計を発動するとカウンターが０になる",
+    "categories": [
+      "強化",
+      "ダメージ",
+      "短計"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "7",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    },
+    {
+      "name": "黄熾",
+      "shortName": "黄",
+      "description": "黄熾ゲージが一定以上になると、武力と知力が上がります。黄熾ゲージは覇道の前進により増加し、時間経過で減少します"
+    }
+  ],
+  "kabuki": "3",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=da2eaa08b23dbfcecea756f18175bbbf",
+    "gameWiki": "https://eiketsudb.com/card/antonius/"
+  }
+}

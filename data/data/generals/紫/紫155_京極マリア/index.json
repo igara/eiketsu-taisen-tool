@@ -1,0 +1,52 @@
+{
+  "no": "紫155",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "b26d7aa967e97d048168f298c500cb5b",
+  "detailImageId": "518920703e33ccff0980f3f4a9bb03e4",
+  "name": "京極マリア",
+  "kanaName": "きょうごくマリア",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "戦国",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "聖女の進軍",
+    "kanaName": "せいじょのしんぐん",
+    "cost": "5",
+    "description": "【陣形】（発動すると陣形が出現し、その中にいる間のみ効果が発生する。陣形は同時に複数発動できない）<br>紫の味方の兵力が徐々に回復する。この効果は範囲内の味方部隊数が少ないほど大きい",
+    "categories": [
+      "回復",
+      "陣形"
+    ],
+    "time": "知力時間",
+    "range": "835d82c080c58bce393f1afc6d49f455"
+  },
+  "power": "4",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    },
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "30",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=b26d7aa967e97d048168f298c500cb5b",
+    "gameWiki": "https://eiketsudb.com/card/kyougoku-maria/"
+  }
+}

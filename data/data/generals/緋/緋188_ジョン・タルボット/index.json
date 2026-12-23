@@ -1,0 +1,54 @@
+{
+  "no": "緋188",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "1ecef3afde2f7a9a8ddfee11ce2b8d20",
+  "detailImageId": "eb849db22e3e2af59d2c810756c7d38b",
+  "name": "ジョン・タルボット",
+  "kanaName": "ジョン・タルボット",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "中世",
+  "cost": "2.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "継援の戦旗",
+    "kanaName": "けいえんのせんき",
+    "cost": "2",
+    "description": "【旗陣形】（旗陣形が出現する。旗陣形は同時に複数発動でき、旗陣形を発動するたびに効果時間が延長され、旗陣形を繋いだ範囲に全ての効果が発生する。陣形と同時に発動できない）<br>味方の兵力が徐々に回復する旗陣形を設置する。さらに以下の短計を発動できる<br>短計・再設置【０．５】：一定時間後に自身の発動した旗陣形を自身の位置に移動させる",
+    "categories": [
+      "回復",
+      "陣形",
+      "短計",
+      "旗陣形"
+    ],
+    "time": "固定時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "7",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "復活",
+      "shortName": "活",
+      "description": "撤退した際、復活するために必要な時間が減少します"
+    },
+    {
+      "name": "先陣",
+      "shortName": "先",
+      "description": "開戦から一定時間、武力と知力が上がります"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=1ecef3afde2f7a9a8ddfee11ce2b8d20",
+    "gameWiki": "https://eiketsudb.com/card/john-talbot/"
+  }
+}

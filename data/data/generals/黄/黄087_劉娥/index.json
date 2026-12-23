@@ -1,0 +1,47 @@
+{
+  "no": "黄087",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "4b5a805c2780d58ed7717f1f4b1e3144",
+  "detailImageId": "e4c63f9a885e6037fa741bde41db188e",
+  "name": "劉娥",
+  "kanaName": "りゅうが",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "1.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "流れ星の子",
+    "kanaName": "ながれぼしのこ",
+    "cost": "4",
+    "description": "最も武力の高い黄の味方の武力が上がり、覇気が溜まる量が増える。さらに最も武力の高い敵の兵力を徐々に減少させる",
+    "categories": [
+      "強化",
+      "妨害"
+    ],
+    "time": "知力時間",
+    "range": "d33f30c325956b1f6363fb6ab0e8f973"
+  },
+  "power": "2",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "48",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=4b5a805c2780d58ed7717f1f4b1e3144",
+    "gameWiki": "https://eiketsudb.com/card/liu-e/"
+  }
+}

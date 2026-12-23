@@ -1,0 +1,51 @@
+{
+  "no": "碧181",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "0c96ac0836d5e289b1f9b2beef66b74b",
+  "detailImageId": "0d136804582f007f2e65bccb32fa5b30",
+  "name": "安禄山",
+  "kanaName": "あんろくざん",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "1.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "安史の乱",
+    "kanaName": "あんしのらん",
+    "cost": "3",
+    "description": "碧の味方の武力が上がる。ただし移動できなくなる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "5",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "伏兵",
+      "shortName": "伏",
+      "description": "敵軍視点から視認されない伏兵状態で開戦します。敵部隊と接触すると知力差によるダメージを与え、伏兵状態は解除されます"
+    },
+    {
+      "name": "復活",
+      "shortName": "活",
+      "description": "撤退した際、復活するために必要な時間が減少します"
+    }
+  ],
+  "kabuki": "20",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=0c96ac0836d5e289b1f9b2beef66b74b",
+    "gameWiki": "https://eiketsudb.com/card/an-lushan/"
+  }
+}

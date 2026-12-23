@@ -36,9 +36,14 @@
       "name": "先陣",
       "shortName": "先",
       "description": "開戦から一定時間、武力と知力が上がります"
+    },
+    {
+      "name": "覇気",
+      "shortName": "覇",
+      "description": "武将コストに応じて覇気が溜まる量が増え、特技「覇気」を持つ武将の武将コスト合計に応じて英傑呼応のダメージが上がります"
     }
   ],
-  "kabuki": "16",
+  "kabuki": "6",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=8b783e29e112b4a82463cb7c1b424b4a",
     "gameWiki": "https://eiketsudb.com/card/yuan-shu-basara/"

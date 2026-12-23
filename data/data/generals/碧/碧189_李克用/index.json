@@ -1,0 +1,46 @@
+{
+  "no": "碧189",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "68c633932aba5da03ee26cb81f03efa8",
+  "detailImageId": "8f4323f3dd61f6b9bd243ff994cae6e1",
+  "name": "李克用",
+  "kanaName": "りこくよう",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "3.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "独眼龍の夜猟",
+    "kanaName": "どくがんりゅうのやりょう",
+    "cost": "7",
+    "description": "碧の味方の武力が上がる。さらに自身の移動速度が上がり、移動しながら弓攻撃を行うようになり、乱戦中も弓攻撃できるようになる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "10",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=68c633932aba5da03ee26cb81f03efa8",
+    "gameWiki": "https://eiketsudb.com/card/rikokuyou/"
+  }
+}

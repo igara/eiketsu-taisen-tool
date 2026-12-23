@@ -1,0 +1,45 @@
+{
+  "no": "EX226",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "431fe4c5cfa8f781bd36ceb1d9b3355e",
+  "detailImageId": "e7611670091ad454301efc59c11d206d",
+  "name": "張郃",
+  "kanaName": "ちょうこう",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "三国志",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "死線の猛槍",
+    "kanaName": "しせんのもうそう",
+    "cost": "4",
+    "description": "武力と槍撃ダメージが上がる。さらに乱戦中も槍が消えなくなる。ただし移動速度が下がり、槍が短くなる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "7",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "槍術",
+      "shortName": "槍",
+      "description": "コストに応じて槍が長くなり、槍撃ダメージが上がります"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=431fe4c5cfa8f781bd36ceb1d9b3355e",
+    "gameWiki": "https://eiketsudb.com/card/zhang-he-ex/"
+  }
+}

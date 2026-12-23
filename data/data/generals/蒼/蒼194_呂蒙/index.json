@@ -1,0 +1,46 @@
+{
+  "no": "蒼194",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "671daed659325b25a9095efbb17790e9",
+  "detailImageId": "383e0806a6d7f2fdd61ea62068d6a633",
+  "name": "呂蒙",
+  "kanaName": "りょもう",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "三国志",
+  "cost": "2.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "百錬の大号令",
+    "kanaName": "ひゃくれんのだいごうれい",
+    "cost": "6",
+    "description": "蒼の味方の武力が上がる。さらに自身の走射時間が延び、自身が弓攻撃を当てている敵に自身を除く対象の味方が以下の兵種アクションを当てた場合、効果を与える<br>突撃：当てるたびに武力を一定時間下げる<br>槍撃：武力を一定時間下げる<br>弓攻撃：移動速度を下げる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "8",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "覇気",
+      "shortName": "覇",
+      "description": "武将コストに応じて覇気が溜まる量が増え、特技「覇気」を持つ武将の武将コスト合計に応じて英傑呼応のダメージが上がります"
+    }
+  ],
+  "kabuki": "4",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=671daed659325b25a9095efbb17790e9",
+    "gameWiki": "https://eiketsudb.com/card/lv-meng-2/"
+  }
+}

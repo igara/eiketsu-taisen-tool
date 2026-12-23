@@ -1,0 +1,49 @@
+{
+  "no": "黄077",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "49800bfa1bd0256700b85f01fbf5e849",
+  "detailImageId": "4c8d4a6250b9de65c2805277e1bb4083",
+  "name": "クレオパトラ",
+  "kanaName": "クレオパトラ",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "古代",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "豊穣神の玉座",
+    "kanaName": "ほうじょうしんのぎょくざ",
+    "cost": "5",
+    "description": "【陣形】（発動すると陣形が出現し、その中にいる間のみ効果が発生する。陣形は同時に複数発動できない）<br>自身と、自身を除く戦場にいる最も武力の高い黄の味方の武力と移動速度が上がり、敵を撃破するたびに対象の味方の黄熾ゲージが増加する。さらに敵の武力を下げる。この陣形は自身と対象の味方を繋ぐ範囲に変化する",
+    "categories": [
+      "全体強化",
+      "妨害",
+      "陣形",
+      "黄熾"
+    ],
+    "time": "知力時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "5",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "覇気",
+      "shortName": "覇",
+      "description": "武将コストに応じて覇気が溜まる量が増え、特技「覇気」を持つ武将の武将コスト合計に応じて英傑呼応のダメージが上がります"
+    }
+  ],
+  "kabuki": "20",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=49800bfa1bd0256700b85f01fbf5e849",
+    "gameWiki": "https://eiketsudb.com/card/cleopatra/"
+  }
+}

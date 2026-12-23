@@ -1,0 +1,46 @@
+{
+  "no": "紫152",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "2c3f801057230c0702264eb0b7564380",
+  "detailImageId": "b35b5c4e924089399592907652dc8e9e",
+  "name": "王莽",
+  "kanaName": "おうもう",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "春秋戦国",
+  "cost": "1.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "符命の知勇",
+    "kanaName": "ふめいのちゆう",
+    "cost": "2",
+    "description": "武力と知力が上がる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "3",
+  "intelligentzia": "3",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "3",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=2c3f801057230c0702264eb0b7564380",
+    "gameWiki": "https://eiketsudb.com/card/oumou/"
+  }
+}

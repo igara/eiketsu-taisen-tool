@@ -1,0 +1,47 @@
+{
+  "no": "EX231",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "6465125a081bc989792ae25dadb6a39f",
+  "detailImageId": "a282d71dedef3d09b8d05c6c25c03090",
+  "name": "柳生十兵衛",
+  "kanaName": "やぎゅうじゅうべえ",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "江戸･幕末",
+  "cost": "2.0",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "燕飛六箇之太刀",
+    "kanaName": "えんぴろっかのたち",
+    "cost": "5",
+    "description": "【陣形】（発動すると陣形が出現し、その中にいる間のみ効果が発生する。陣形は同時に複数発動できない）<br>自身の武力が上がり、乱戦中も斬撃ができるようになる。さらに自身が斬撃中でなければ突撃されるたびに斬撃を行う。さらに敵の武力を下げる",
+    "categories": [
+      "強化",
+      "妨害",
+      "陣形"
+    ],
+    "time": "知力時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "8",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=6465125a081bc989792ae25dadb6a39f",
+    "gameWiki": "https://eiketsudb.com/card/yagyuu-juubee-2-ex/"
+  }
+}

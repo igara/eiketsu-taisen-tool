@@ -1,0 +1,48 @@
+{
+  "no": "蒼185",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "58f32e37a793a85b8e94dd0ca3729194",
+  "detailImageId": "0284cfc669b5a3e2a522a4b637aa9c0a",
+  "name": "ウェルキンゲトリクス",
+  "kanaName": "ウェルキンゲトリクス",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "古代",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "解放の先導者",
+    "kanaName": "かいほうのせんどうしゃ",
+    "cost": "4",
+    "description": "戦場にいる間武力が徐々に上がる。さらに計略効果中に自軍の士気を消費することで再度計略を発動できる。再度計略を発動した場合、蒼の味方の武力が上がる。自身の武力が一定以上の場合、さらに兵力が回復する",
+    "categories": [
+      "強化",
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "槍術",
+      "shortName": "槍",
+      "description": "コストに応じて槍が長くなり、槍撃ダメージが上がります"
+    }
+  ],
+  "kabuki": "4",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=58f32e37a793a85b8e94dd0ca3729194",
+    "gameWiki": "https://eiketsudb.com/card/vercingetorix/"
+  }
+}

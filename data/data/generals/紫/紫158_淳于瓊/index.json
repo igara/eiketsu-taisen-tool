@@ -1,0 +1,46 @@
+{
+  "no": "紫158",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "de464a681733939875edf9c4620f6883",
+  "detailImageId": "8b0f0a665994fa964eb2044ffebafe7b",
+  "name": "淳于瓊",
+  "kanaName": "じゅんうけい",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "三国志",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "烏巣の魔人",
+    "kanaName": "うそうのまじん",
+    "cost": "5",
+    "description": "武力が上がる。この効果は敵軍の士気が多いほど大きい。一定以上武力が上がると、さらに攻城力が上がり、攻城ゲージが敵の攻撃で下がらなくなる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "9",
+  "intelligentzia": "3",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=de464a681733939875edf9c4620f6883",
+    "gameWiki": "https://eiketsudb.com/card/chunyu-qiong/"
+  }
+}

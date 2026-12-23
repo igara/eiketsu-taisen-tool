@@ -1,0 +1,48 @@
+{
+  "no": "PL133",
+  "appear": "第6弾-PL",
+  "appearPatterns": [
+    "大戦スタンプキャンペーン: 26/12/23〜27/01/05"
+  ],
+  "id": "6b2ba15d1fe223eb44e100fe42fdf151",
+  "detailImageId": "9a86a82009a8576ee45f6b2b35a8306e",
+  "name": "諏訪頼重",
+  "kanaName": "すわよりしげ",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "中世",
+  "cost": "2.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "頬ずり",
+    "kanaName": "ほおずり",
+    "cost": "4",
+    "description": "武力が上がり、兵力が徐々に回復する。敵と乱戦していると後光が徐々に大きくなる。さらに後光が発生している時、以下の短計を発動できる。ただし効果終了時に一定時間計略を使用できなくなる<br>短計・神力放出【１】：範囲内の敵を弾く。この効果は後光が大きいほど大きい。ただし短計を発動すると、後光はリセットされる",
+    "categories": [
+      "強化",
+      "回復",
+      "特殊",
+      "短計"
+    ],
+    "time": "固定時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "7",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=6b2ba15d1fe223eb44e100fe42fdf151",
+    "gameWiki": "https://eiketsudb.com/card/suwa-yorishige-2-nigewaka/"
+  }
+}

@@ -1674,6 +1674,105 @@
     }
   },
   {
+    "no": "蒼184",
+    "deckImageHash": "e387e1c5c066f047f1277007439f203f677f201f012f31a51cfd04e1f426fc18",
+    "name": "アショーカ",
+    "kanaName": "アショーカ",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼185",
+    "deckImageHash": "01ff07fd10bf041ce144d9e0b9e138673de50186e41fc03f803e80dee0f5c1f3",
+    "name": "ウェルキンゲトリクス",
+    "kanaName": "ウェルキンゲトリクス",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼186",
+    "deckImageHash": "d003fe47fd3e8402acfc30fc300e7f2076007f01ffc078eaf09c7f183fcf8400",
+    "name": "カールヴァキー",
+    "kanaName": "カールヴァキー",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼187",
+    "deckImageHash": "1e731cb92c2e701ef13fe01be40dec046904cb0afb0f9a8ef082fa80f846f84f",
+    "name": "ザントライユ",
+    "kanaName": "ザントライユ",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼188",
+    "deckImageHash": "4b07145fe21fc40fc09fe236db1c58433fc36282407e387dfc3fdc033e03ac01",
+    "name": "シャクシャイン",
+    "kanaName": "シャクシャイン",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼189",
+    "deckImageHash": "0068007403ff3fff3b2060fc387f007f10df00f7007fd03f047f003fc13be03f",
+    "name": "孫晧",
+    "kanaName": "そんこう",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼190",
+    "deckImageHash": "5dc2ff80fd00f5107e277d82f606e018b01ef68f0e440ecec6c0e220e02779ff",
+    "name": "ティシヤラクシター",
+    "kanaName": "ティシヤラクシター",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼191",
+    "deckImageHash": "1fc03f80397c70f8fc74f948f804fc10fc18fe88ff00fc00fe00f3c4fd00fd01",
+    "name": "ボールス",
+    "kanaName": "ボールス",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼192",
+    "deckImageHash": "03c2787c701e733e791ffa9e7068e008730e72666460679bfdff832ec8400781",
+    "name": "養甫尼",
+    "kanaName": "ようほに",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼193",
+    "deckImageHash": "c7f7e061e0f8e050cc78c0f8c8f8c93cfd98f8d8f808a306030fef00ff80be83",
+    "name": "陸機",
+    "kanaName": "りくき",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "蒼194",
+    "deckImageHash": "07f727f90f304630eb72f04f706bf000fe01f38f4218e01ff043fc077e07a207",
+    "name": "呂蒙",
+    "kanaName": "りょもう",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
     "no": "EX001",
     "deckImageHash": "03c703e167cccdc6e1f3fc0ec305f009f00ff0073ce0ce33e001f865c7e1fbc0",
     "name": "羽柴秀吉",
@@ -1989,6 +2088,42 @@
     }
   },
   {
+    "no": "EX210",
+    "deckImageHash": "001f281d7c947ff43e703e074c0e3c2f3c6738671837780e780ef80f380fb80f",
+    "name": "大神一郎",
+    "kanaName": "おおがみいちろう",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "EX214",
+    "deckImageHash": "10373b9d6070f03ff2660df21d723e207ffe10640c5c1d583fb00fc01fe03cf0",
+    "name": "大河新次郎",
+    "kanaName": "たいがしんじろう",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "EX218",
+    "deckImageHash": "f982ffa07e807d007f107f50ed60600f7e07780719831f87120d33c6731fb127",
+    "name": "ローラン",
+    "kanaName": "ローラン",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "EX225",
+    "deckImageHash": "e7877649770c7500f3a2f204fad8f808c19ec3b2187e193c13be384008d6fc3f",
+    "name": "長宗我部盛親",
+    "kanaName": "ちょうそかべもりちか",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
     "no": "PL001",
     "deckImageHash": "3fe3863d203f0127f143ebe7c31f02013e1f351f0c4b80a760f301e319e4fdc1",
     "name": "信",
@@ -2227,6 +2362,15 @@
     "deckImageHash": "fff771f10640074003f007f806fc06fe01fe00f700f770fcebf183fc20f800c7",
     "name": "手塚国光",
     "kanaName": "てづかくにみつ",
+    "color": {
+      "name": "蒼"
+    }
+  },
+  {
+    "no": "PL136",
+    "deckImageHash": "00027fedfc0ef90cf78e0017dc1d8639bcffdd7fc2018000a0fe81d69d1bec01",
+    "name": "北条時行",
+    "kanaName": "ほうじょうときゆき",
     "color": {
       "name": "蒼"
     }
@@ -3906,6 +4050,105 @@
     }
   },
   {
+    "no": "緋184",
+    "deckImageHash": "1b803f1c1e1f143f6fbf4ca6c068b1c021c0f190fe0cfe2efc14ff1c1f803d80",
+    "name": "アウグストゥス",
+    "kanaName": "アウグストゥス",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋185",
+    "deckImageHash": "42831f9d3e1e2f127dc0e00e37e207f1f07ff83001fa2ad007f87f206417a03f",
+    "name": "アグリッパ",
+    "kanaName": "アグリッパ",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋186",
+    "deckImageHash": "7f10ff88e5846e80e38043b8cfe00ff88fdc0c3e047e12f27802601f01ff03ff",
+    "name": "於菊",
+    "kanaName": "おきく",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋187",
+    "deckImageHash": "17d07f3c2f9c082cfd7c74532047c1a4fddc3d46014c0e6c0fff01f90702d703",
+    "name": "カエサル",
+    "kanaName": "カエサル",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋188",
+    "deckImageHash": "fd03ff09fb00f010f186ff22f202f007fdb0fc31fc40e006fdc279c02cc0ee83",
+    "name": "ジョン・タルボット",
+    "kanaName": "ジョン・タルボット",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋189",
+    "deckImageHash": "03807ff07c9871dc028c07de5ffc7610c51807ed37e8262e767cf6d0eac013c0",
+    "name": "曹節",
+    "kanaName": "そうせつ",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋190",
+    "deckImageHash": "c1c2df89bfce3400ffe5f364e020c122e7d9deff80c90002600de00fb123ff87",
+    "name": "武田信玄",
+    "kanaName": "たけだしんげん",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋191",
+    "deckImageHash": "01c003e007fc7f7f7c0ffa06f302f203ea0be40fc60f075606f60e660e66ce74",
+    "name": "ブルータス",
+    "kanaName": "ブルータス",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋192",
+    "deckImageHash": "1ac3fc81be04f68cee327e387848bc88fc00fc00ff80ffc023baffa6078003da",
+    "name": "ポンペイウス",
+    "kanaName": "ポンペイウス",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋193",
+    "deckImageHash": "01f003300fe63ffe3310321f785b3c7afef73e5e00180233f02300077d0fb99f",
+    "name": "ムキア",
+    "kanaName": "ムキア",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "緋194",
+    "deckImageHash": "03e21ff03f007b8e3c767f7d76125000f802730376c137ec3de379e07cf028c0",
+    "name": "ユリア",
+    "kanaName": "ユリア",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
     "no": "EX004",
     "deckImageHash": "7fe0fe7c383818081b801de00ffc07f30fe23ffe303e3010000cf01ff0dfe41f",
     "name": "大村益次郎",
@@ -4230,6 +4473,33 @@
     }
   },
   {
+    "no": "EX213",
+    "deckImageHash": "2ef2107c701e721f730666011eec1ff4407ef07ff01e400ff807e21bd20cd60f",
+    "name": "真宮寺さくら",
+    "kanaName": "しんぐうじさくら",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "EX223",
+    "deckImageHash": "3f077f81753cc00ce01d401f641fd70fff8ffd88cc08800ec003c003ff87ffa1",
+    "name": "昌平君",
+    "kanaName": "しょうへいくん",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "EX226",
+    "deckImageHash": "dc734f7d003e001fc7fee780f800981bfd0fd627ce38800c8600f386f982fe87",
+    "name": "張郃",
+    "kanaName": "ちょうこう",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
     "no": "PL012",
     "deckImageHash": "01f7003d0f8e1bf31fbc1b820f801ff80f9f0d8f03c3049f041f011f379f078f",
     "name": "神楽",
@@ -4423,6 +4693,15 @@
     "deckImageHash": "000300017edeffffaf1f282eb80efc08fb00f9807e60fe061fc422001b0e3fff",
     "name": "真田弦一郎",
     "kanaName": "さなだげんいちろう",
+    "color": {
+      "name": "緋"
+    }
+  },
+  {
+    "no": "PL134",
+    "deckImageHash": "6062fc3cff428f401bc46fccf00ef00df007f7ef3007e003c0018803f807ffff",
+    "name": "海野幸康",
+    "kanaName": "うんのゆきやす",
     "color": {
       "name": "緋"
     }
@@ -6075,6 +6354,105 @@
     }
   },
   {
+    "no": "碧181",
+    "deckImageHash": "006236fc7c7e6c2327bf05bfa8734003c07790711af91e638feb0fea0601cf81",
+    "name": "安禄山",
+    "kanaName": "あんろくざん",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧182",
+    "deckImageHash": "3fc2fff07c003d00dde00f58d3587ac079c078217c1e7e0effcf7fe101b00030",
+    "name": "夏侯月姫",
+    "kanaName": "かこうげっき",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧183",
+    "deckImageHash": "63634379107c30fe7b1ff338d1c070c0cc00478963993ff936e05f9c1fd031e0",
+    "name": "姜維",
+    "kanaName": "きょうい",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧184",
+    "deckImageHash": "7e00fb4c70667e41f83ff838f0701c03c71fc2f7d00f800700071f1e4f370fba",
+    "name": "吉良上野介",
+    "kanaName": "きらこうずけのすけ",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧185",
+    "deckImageHash": "00027001ffe8fdfee80fee071c21507f707f787f0037005711cf1ce61cf09c78",
+    "name": "朱全忠",
+    "kanaName": "しゅぜんちゅう",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧186",
+    "deckImageHash": "7f00bc70fa7ef000f01bf81fd019e40779803f1ffe327800fe5e2e411d9202f8",
+    "name": "張翼",
+    "kanaName": "ちょうよく",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧187",
+    "deckImageHash": "07c727dd601e23c63def304e184e784cfc4e7d4038c0eec27ece9cce63c8a041",
+    "name": "松平忠直",
+    "kanaName": "まつだいらただなお",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧188",
+    "deckImageHash": "100233847396f3ff8c367fe07fe078004080e3e00fe2fff87fff1f8e007d0004",
+    "name": "楊貴妃",
+    "kanaName": "ようきひ",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧189",
+    "deckImageHash": "38077201fd26ef1aeeff0a4f004d60279c55e079c378b1e0c178c0fcd87c907c",
+    "name": "李克用",
+    "kanaName": "りこくよう",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧190",
+    "deckImageHash": "7f00fbc0fff08300d3df819fe007e006f00fe3970e51233c1bff006f27332708",
+    "name": "李白",
+    "kanaName": "りはく",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "碧191",
+    "deckImageHash": "00007f087e7e7c6f6c075d63007764f31e007c007f787ff07ff658fa08ff0000",
+    "name": "劉太妃",
+    "kanaName": "りゅうたいひ",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
     "no": "EX003",
     "deckImageHash": "3f033f393f7c082007903e793c3c163e278e4b9cf01e908f8a3ee23fe250f484",
     "name": "魏延",
@@ -6349,6 +6727,33 @@
     "deckImageHash": "78207c7c3cbe0d86fc9f7807f0072807f803f210fd28f187e587e9876f4304c1",
     "name": "玄奘三蔵",
     "kanaName": "げんじょうさんぞう",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "EX211",
+    "deckImageHash": "00070de93c1e1fdfdfc33e0c3c0c3e0c7e1e3e0e3c063c073c2f1c3f1e78a058",
+    "name": "李 紅蘭",
+    "kanaName": "りこうらん",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "EX221",
+    "deckImageHash": "03e78fc1c7d307c03bf01fb03e24ec05b4ef80bf900fbc01cc000e070d8ff6df",
+    "name": "徳川光圀",
+    "kanaName": "とくがわみつくに",
+    "color": {
+      "name": "碧"
+    }
+  },
+  {
+    "no": "EX227",
+    "deckImageHash": "f807f88fc21e70853e7db860fc026417008718be1e7a1e3f3f7f3b2f0005d80c",
+    "name": "岳飛",
+    "kanaName": "がくひ",
     "color": {
       "name": "碧"
     }
@@ -8280,6 +8685,105 @@
     }
   },
   {
+    "no": "玄186",
+    "deckImageHash": "7fffbc3d489c000051c7570317d025fce5fec0e501601dec3ee83cec0e448373",
+    "name": "上杉謙信",
+    "kanaName": "うえすぎけんしん",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄187",
+    "deckImageHash": "6190e49cfe07f807f1cf7083708f600f620762036f9f278e028f038f0387e79f",
+    "name": "グズリーズ",
+    "kanaName": "グズリーズ",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄188",
+    "deckImageHash": "ffe0ff80b200f602f007e8c2f807fc07f01fc01f4e03487fc8f9c8f84cf8c0d8",
+    "name": "扈輒",
+    "kanaName": "こちょう",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄189",
+    "deckImageHash": "02777c39723e023e327f887fe81f00076873e7a101e3f07269c06040ff89eec7",
+    "name": "司馬尚",
+    "kanaName": "しばしょう",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄190",
+    "deckImageHash": "07f21fe10fc01fc49f77102e080e0dfe393f909e3660f443e1c062c7e39f819c",
+    "name": "仙桃院",
+    "kanaName": "せんとういん",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄191",
+    "deckImageHash": "007f00bf7e3f001fe00f903fc07bd03b80fd630c6f0fe10770077e03781bb03f",
+    "name": "ソルフィン",
+    "kanaName": "ソルフィン",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄192",
+    "deckImageHash": "000007e4fc76ffb6fc97f183c303c30c026ec07e20f633f38ff3e4e4f030f410",
+    "name": "伊達宗城",
+    "kanaName": "だてむねなり",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄193",
+    "deckImageHash": "3e037f11f910f1b0e3df601e78bac0a0c0023606ef067b7f783f507e167c0e30",
+    "name": "趙氏貞",
+    "kanaName": "ちょうしてい",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄194",
+    "deckImageHash": "7ff33e391e100d80ffffd1dd4084060007f0c7f207e681e8e003ff00f198cb8f",
+    "name": "日野富子",
+    "kanaName": "ひのとみこ",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄195",
+    "deckImageHash": "800f7c7f3c303f03f7b8f3a80b4c018e01ce07c71f86df82efcabba4ea00c603",
+    "name": "細川勝元",
+    "kanaName": "ほそかわかつもと",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "玄196",
+    "deckImageHash": "c6fffe0bdc00d001f063f013ee03e685ff0ceb05f200ff00e063bd720e0bcd83",
+    "name": "山名宗全",
+    "kanaName": "やまなそうぜん",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
     "no": "EX002",
     "deckImageHash": "1e7f3c052a407f70f63e23d8e0fc7004fbdfe3070c0700870077081fc83ffc2b",
     "name": "相楽総三",
@@ -8680,6 +9184,33 @@
     "deckImageHash": "947fe90f7842f840f000f003f807fe3ff59ff30ff000c0078c109e01be86bfc7",
     "name": "フレイディス",
     "kanaName": "フレイディス",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "EX217",
+    "deckImageHash": "006f0bf10ff01ff0bfe7dc2db0068007f807fc02fe03fa01fe01fc02f80af893",
+    "name": "マリア・タチバナ",
+    "kanaName": "マリア・タチバナ",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "EX224",
+    "deckImageHash": "5fc779e173a03102f4e767e30016c01ff01ff10fe1c7c2104350077e0f5f81d9",
+    "name": "地獄太夫",
+    "kanaName": "じごくだゆう",
+    "color": {
+      "name": "玄"
+    }
+  },
+  {
+    "no": "EX228",
+    "deckImageHash": "800fc3c3c3e1dfc18fcfec83f802f210f610f418f609fd0cf818f850c327ed07",
+    "name": "明智光秀",
+    "kanaName": "あけちみつひで",
     "color": {
       "name": "玄"
     }
@@ -10242,6 +10773,132 @@
     }
   },
   {
+    "no": "紫150",
+    "deckImageHash": "00001efe78ffd08ff8073c1fbc03f901f39e723cf00eb00680034c3f1c3fdc1f",
+    "name": "悪来",
+    "kanaName": "あくらい",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫151",
+    "deckImageHash": "28071ffbf01ee00e14c20fc36f0f7c074803f01fc2ff839c7eb0c032f0f0f619",
+    "name": "悪路王",
+    "kanaName": "あくろおう",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫152",
+    "deckImageHash": "807f01ff47bc0698bf437cc0bc09117c0ff00fc001ff0ff0381be789cf20ef01",
+    "name": "王莽",
+    "kanaName": "おうもう",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫153",
+    "deckImageHash": "038f07e90fe41fe007a01db87c387a7a7bcf618f2036027c0efe0efa03f8c091",
+    "name": "小野小町",
+    "kanaName": "おののこまち",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫154",
+    "deckImageHash": "00c703fd0ffa0ae70f2f4ce845c03fe1f1c37ddc61ce01c0c0e781f1c7f18703",
+    "name": "華佗",
+    "kanaName": "かだ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫155",
+    "deckImageHash": "6a023f913bd839b8ffb8f80e980ce01afc18530a83e338f33ee308633fa71b01",
+    "name": "京極マリア",
+    "kanaName": "きょうごくマリア",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫156",
+    "deckImageHash": "6c77fb71d206080d0c1b1f007f9ce1ec9beef93ee00cc300e000eb583a78bcfc",
+    "name": "高師冬",
+    "kanaName": "こうのもろふゆ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫157",
+    "deckImageHash": "efe7f00df08c0382f2fcf8bb083d000d0a4f3fb67d7890107c185fd5801f807e",
+    "name": "光武帝",
+    "kanaName": "こうぶてい",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫158",
+    "deckImageHash": "be5f01e10f000f7e0b7f3b3f101e011c18183e3073e1ff8cbecc3e033c11f027",
+    "name": "淳于瓊",
+    "kanaName": "じゅんうけい",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫159",
+    "deckImageHash": "ffb8bf0c3602e003fc47fc033f109f00ee00f83eff18f800c03cc03f81fd38f1",
+    "name": "仁木頼章",
+    "kanaName": "にっきよりあき",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫160",
+    "deckImageHash": "fc07f0011fe03e1efe1e7030fa047b067003601be45f1e6f1c06bf20ff50f1b0",
+    "name": "細川清氏",
+    "kanaName": "ほそかわきようじ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫161",
+    "deckImageHash": "05ff043d0c3c1ddc7dec70c6e1c1c1c1b3f185ec382533e027f60ff907f0c801",
+    "name": "細川頼之",
+    "kanaName": "ほそかわよりゆき",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫162",
+    "deckImageHash": "fc40f11c9576133c0279383f7c43f83800f821e063e07eff7e3e7e3c63320160",
+    "name": "メリッサ",
+    "kanaName": "メリッサ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "紫163",
+    "deckImageHash": "77e37e79c000c11ef825e220e23ef3707e1c7c0ff803e80360037800ff3f03ef",
+    "name": "劉曼",
+    "kanaName": "りゅうまん",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
     "no": "EX025",
     "deckImageHash": "81cf038f00df01ff01fc07f80fb80d9d3c0f3007333e317e9fbf018c818cd5c3",
     "name": "大嶽丸",
@@ -10512,6 +11169,33 @@
     }
   },
   {
+    "no": "EX216",
+    "deckImageHash": "00ff107f00fe227ba6ff7b1bcf008003078347cb20b917fcd07ce0fef380f081",
+    "name": "神崎すみれ",
+    "kanaName": "かんざきすみれ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "EX219",
+    "deckImageHash": "c3c0e338f70ef2488ece0c5f041f6197f2c2fb00e1b061fcf0ff000c0fc587dc",
+    "name": "加賀千代女",
+    "kanaName": "かがのちよじょ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "EX229",
+    "deckImageHash": "f0ef7b819fe02c00ff8f7dc02de001c061817dd8fd00fc073c033c507fe0e3f0",
+    "name": "今川氏親",
+    "kanaName": "いまがわうじちか",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
     "no": "PL032",
     "deckImageHash": "8e9f01e303e0f7e001c005833cff7c5f7c1f3c8f3c08dc06fc0f6c0ffc08c80d",
     "name": "風間千景",
@@ -10669,6 +11353,15 @@
     "deckImageHash": "ff6f7c1d780808c0007e183e6f9e47c20e033f007f00fff873807eee3ebf0100",
     "name": "徳川カズヤ",
     "kanaName": "とくがわカズヤ",
+    "color": {
+      "name": "紫"
+    }
+  },
+  {
+    "no": "PL135",
+    "deckImageHash": "6077783ff03e800700678023f879fdbcfccef80ff003e003e009e039ec5fc19d",
+    "name": "小笠原貞宗",
+    "kanaName": "おがさわらさだむね",
     "color": {
       "name": "紫"
     }
@@ -11772,6 +12465,141 @@
     }
   },
   {
+    "no": "琥123",
+    "deckImageHash": "18070ffd0df01dcc0ddc159c16f00ff81f183ffc381e381218dc100f7cf5c873",
+    "name": "青柳",
+    "kanaName": "あおやなぎ",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥124",
+    "deckImageHash": "0ec70c1d1a3c1f9e1fb81f7c1c76006619120fe01fe07ff07ff0ff70fc40a000",
+    "name": "浅野内匠頭",
+    "kanaName": "あさのたくみのかみ",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥125",
+    "deckImageHash": "1fe0fef86e982810fe77fd98f8084008e580c402384f7beff004f003f003f5ff",
+    "name": "大石内蔵助",
+    "kanaName": "おおいしくらのすけ",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥126",
+    "deckImageHash": "00071dfb5cfc07f017e01f685d1dce0c009ec0035f075fef01e707e507ecb7c0",
+    "name": "大石良金",
+    "kanaName": "おおいしよしかね",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥127",
+    "deckImageHash": "03230e193ede1e9e3bdf7a1ec01a801d8019e0037f0bbfe99ff901db402fc00f",
+    "name": "大石りく",
+    "kanaName": "おおいしりく",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥128",
+    "deckImageHash": "0100603c75fe71fff0df638f638640232c772b84039e03df33ff203d106cd878",
+    "name": "大野治長",
+    "kanaName": "おおのはるなが",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥129",
+    "deckImageHash": "018763d13c0c3ffc7c786f3c73304832e3fe61ff401f0402096007f04ffce0de",
+    "name": "木村重成",
+    "kanaName": "きむらしげなり",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥130",
+    "deckImageHash": "71f7f81d65060d849be4e8f8d880f9426f03e703d7035a073007f43ef83c901f",
+    "name": "呼延灼",
+    "kanaName": "こえんしゃく",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥131",
+    "deckImageHash": "c1f7bbb90d38041c342c781ef80ef08fc0db845f123f811f1cce047f123fa01f",
+    "name": "司馬越",
+    "kanaName": "しばえつ",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥132",
+    "deckImageHash": "0300ff8c7c3cc23f04ff004f05879d9f49461fc77bc1f140e707fe09fc04f804",
+    "name": "司馬倫",
+    "kanaName": "しばりん",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥133",
+    "deckImageHash": "07830fc17fc03fe074c007e40b986bfe0ffd4fe5624802338318fc15bc1fb80e",
+    "name": "豊臣秀頼",
+    "kanaName": "とよとみひでより",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥134",
+    "deckImageHash": "fe00fe8081fc8f8c9785f31784328e3c805e6198fb867c4e1f5cc0dcc80f7f80",
+    "name": "塙団右衛門",
+    "kanaName": "ばんだんえもん",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥135",
+    "deckImageHash": "c1c2f80df80ff807f817f3c0e383c303e30ee4b8cff00f807fcdf100d024fe21",
+    "name": "ペドロ１世",
+    "kanaName": "ペドロ１せい",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥136",
+    "deckImageHash": "7fb27e18fc0e010c7f8e7806f801f00fc00fc40fe106e3f7ffbb2f1b00e8e001",
+    "name": "楊艶",
+    "kanaName": "ようえん",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "琥137",
+    "deckImageHash": "1e607c787c0efd807cee9f8fdc00d800dc98d6f0d60057331e547ef87ef00038",
+    "name": "淀の方",
+    "kanaName": "よどのかた",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
     "no": "EX057",
     "deckImageHash": "1b82fe211e764a5cc19cc1459247dd8fdf4291c4f004fb9cfdffc183d80f8001",
     "name": "京極竜子",
@@ -11992,6 +12820,24 @@
     "deckImageHash": "800761fd90e603ff2ff9012e296627f01e3f0e7c01ee030f9a21b9aff790f001",
     "name": "燕青",
     "kanaName": "えんせい",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "EX212",
+    "deckImageHash": "00070ce1f772777a00403970ff787e7c7e4e7f86e824e600f00ff00ff00ff00b",
+    "name": "桐島カンナ",
+    "kanaName": "きりしまカンナ",
+    "color": {
+      "name": "琥"
+    }
+  },
+  {
+    "no": "EX222",
+    "deckImageHash": "5ff73bfd00600033b1d799879c234323c41f081ff40fe40fe08723c742cfc1ec",
+    "name": "細川幽斎",
+    "kanaName": "ほそかわゆうさい",
     "color": {
       "name": "琥"
     }
@@ -12744,6 +13590,150 @@
     }
   },
   {
+    "no": "黄074",
+    "deckImageHash": "fe07e0c1e01af81ee408ee20cc1f83df733f641f084f305a71dfe780dd80bc01",
+    "name": "アントニウス",
+    "kanaName": "アントニウス",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄075",
+    "deckImageHash": "dfd3d8c17860de00bfa0fe0bd18e800d82037e00fdfce97030703ee63f919383",
+    "name": "宇喜也嘉",
+    "kanaName": "おぎやか",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄076",
+    "deckImageHash": "00032ff50c77b89f9c3fb8379c338403d307f3118315e30fe67bcc399aa8b005",
+    "name": "カエサリオン",
+    "kanaName": "カエサリオン",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄077",
+    "deckImageHash": "1f077d791c3c0c2c337455ce24ea339812cd364e7c5e381cf09e7887ec238e06",
+    "name": "クレオパトラ",
+    "kanaName": "クレオパトラ",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄078",
+    "deckImageHash": "08f726dd1f900db88071f00373ff31c369fcc0f901fd087102610381179fbfcf",
+    "name": "尚円王",
+    "kanaName": "しょうえんおう",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄079",
+    "deckImageHash": "7e70fc6070307678fe60ff80f100f183fcff883a10be001e611fe41fe03fc007",
+    "name": "石勒",
+    "kanaName": "せきろく",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄080",
+    "deckImageHash": "2fc0fff8fe1038000190e038ee68cffd1c309e1e3e3e0f46efff31de091f0000",
+    "name": "セレネ",
+    "kanaName": "セレネ",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄081",
+    "deckImageHash": "018003f80bff07ff00ee3fee5d92c0e0e3e05f0f3c0c0f3803f803fc01ff01ee",
+    "name": "ヒュースケン",
+    "kanaName": "ヒュースケン",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄082",
+    "deckImageHash": "7c82fcc0f8707836783e79bc619360192f370f030f231f614de04bf147f48594",
+    "name": "プトレマイオス１世",
+    "kanaName": "プトレマイオス１せい",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄083",
+    "deckImageHash": "007fe18901ce13ff4f9f1e8019e2a1cbe2c3c3418077cc5ffc7f9e072401803f",
+    "name": "冒頓単于",
+    "kanaName": "ぼくとつぜんう",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄084",
+    "deckImageHash": "04634cf97f007f86ff8efe087e00e402f603300f087be6cefccd3b46700ee007",
+    "name": "ボヘミア王ヨハン",
+    "kanaName": "ボヘミアおうヨハン",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄085",
+    "deckImageHash": "010707e1cff2cfe00f90fc0e7e08fb0af11f0d4b186b3a687eec3cee6d8ca000",
+    "name": "羊献容",
+    "kanaName": "ようけんよう",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄086",
+    "deckImageHash": "100762c14dfcc7fc197c07e6000f78fbe0ffc01e00fe08fc1dff320f304fe082",
+    "name": "劉淵",
+    "kanaName": "りゅうえん",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄087",
+    "deckImageHash": "f03fe33580581b6cf1c6f417641e223c1e1f7e8b0e05f3022381cdd8587f901f",
+    "name": "劉娥",
+    "kanaName": "りゅうが",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄088",
+    "deckImageHash": "7cf07c0cfc056187e1cfb007f007f1c4fffb4fd8000c8189479b7a7a8043c18f",
+    "name": "劉聡",
+    "kanaName": "りゅうそう",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "黄089",
+    "deckImageHash": "00c710217bfc7fb27e714e36f112d0c278607483c65cde78870c2f0a7f18bf30",
+    "name": "劉曜",
+    "kanaName": "りゅうよう",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
     "no": "EX158",
     "deckImageHash": "00070315cffc4ff3fe73f987e007c200bf81bfe13ec00e10033ec26d107f9167",
     "name": "奈多夫人",
@@ -12807,6 +13797,51 @@
     }
   },
   {
+    "no": "EX215",
+    "deckImageHash": "00020fe01ff8fff8beff307830ec02a4001e43c057f27ff27fd2eff87b800200",
+    "name": "アイリス",
+    "kanaName": "アイリス",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "EX220",
+    "deckImageHash": "1bff60fb0023e603ee7103f82ee00d363e7fd66738622021c21af300fd07ff01",
+    "name": "妙林尼",
+    "kanaName": "みょうりんに",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "EX230",
+    "deckImageHash": "0082e2d8e3dec3eef5c67c00f280ffa0e1e041f841fc19fc7ffc47f00e700780",
+    "name": "彦鶴姫",
+    "kanaName": "ひこつるひめ",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "EX231",
+    "deckImageHash": "ffc72307a0e6e009e105d87f09ef010fc00efc89f838e03f80ff20ffb07c801d",
+    "name": "柳生十兵衛",
+    "kanaName": "やぎゅうじゅうべえ",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "EX232",
+    "deckImageHash": "0ff03cf87f907c007cce80688ef5c1f0ebf808d003f003ff83f0e7f04fe00fc0",
+    "name": "孟優",
+    "kanaName": "もうゆう",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
     "no": "PL093",
     "deckImageHash": "07e709cf380fe04700ffc1ffc07e001eff07f903c08381e3c3f078e0f800fbc6",
     "name": "比古清十郎",
@@ -12847,6 +13882,15 @@
     "deckImageHash": "000700017dbeffbffc1ff80cf04ec45000100df21ff2f3ee6bf019e03f06259e",
     "name": "幸村精市",
     "kanaName": "ゆきむらせいいち",
+    "color": {
+      "name": "黄"
+    }
+  },
+  {
+    "no": "PL133",
+    "deckImageHash": "0002781cf4aeeff64c1046e052ee3bfe1ff87e7c183e2202fe0ffc20e1d208e2",
+    "name": "諏訪頼重",
+    "kanaName": "すわよりしげ",
     "color": {
       "name": "黄"
     }
