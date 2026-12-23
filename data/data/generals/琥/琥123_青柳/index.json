@@ -1,0 +1,46 @@
+{
+  "no": "琥123",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "d0d7a68b167da60e129ab8a8b943f81e",
+  "detailImageId": "0f63871c2446e8db7c3a61f65c67607c",
+  "name": "青柳",
+  "kanaName": "あおやなぎ",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "1.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "水盃の挺身",
+    "kanaName": "みずさかずきのていしん",
+    "cost": "2",
+    "description": "最も武力の高い琥の味方の武力によるダメージを軽減し、琥煌ゲージが増加する。ただし自身は撤退する",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "d33f30c325956b1f6363fb6ab0e8f973"
+  },
+  "power": "2",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=d0d7a68b167da60e129ab8a8b943f81e",
+    "gameWiki": "https://eiketsudb.com/card/aoyanagi/"
+  }
+}

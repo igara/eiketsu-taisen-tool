@@ -1,0 +1,46 @@
+{
+  "no": "EX225",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "1d9006a367a672c47386013f217309db",
+  "detailImageId": "3141226ae29ca63775147b4a522928d9",
+  "name": "長宗我部盛親",
+  "kanaName": "ちょうそかべもりちか",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "戦国",
+  "cost": "3.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "猪突爆進",
+    "kanaName": "ちょとつばくしん",
+    "cost": "6",
+    "description": "武力と移動速度が上がる。さらに突撃を敵に当てた位置を起点とした範囲に、敵に武力によるダメージを与える爆風を発生させる。ダメージは互いの武力で上下する",
+    "categories": [
+      "強化",
+      "ダメージ"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "10",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=1d9006a367a672c47386013f217309db",
+    "gameWiki": "https://eiketsudb.com/card/chousokabe-morichika-ex/"
+  }
+}

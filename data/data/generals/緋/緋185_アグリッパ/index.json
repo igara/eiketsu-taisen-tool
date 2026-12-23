@@ -1,0 +1,46 @@
+{
+  "no": "緋185",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "51d18432d05fd3207e6478e2c514c83c",
+  "detailImageId": "dd8bd83e80e5e101f7504bea885ef888",
+  "name": "アグリッパ",
+  "kanaName": "アグリッパ",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "古代",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "勇気の目覚め",
+    "kanaName": "ゆうきのめざめ",
+    "cost": "4",
+    "description": "戦場にいる最も武力の高い古代の味方の武力が高いほど、武力が上がる。一定以上武力が上がると、さらに移動速度が上がり、一定回数突撃を敵に当てるたびに覇道が前進する",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "先陣",
+      "shortName": "先",
+      "description": "開戦から一定時間、武力と知力が上がります"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=51d18432d05fd3207e6478e2c514c83c",
+    "gameWiki": "https://eiketsudb.com/card/agrippa/"
+  }
+}

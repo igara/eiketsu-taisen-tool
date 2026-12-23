@@ -1,0 +1,49 @@
+{
+  "no": "琥135",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "7a90c0fc6526ef1f98ae3133de0bf2e0",
+  "detailImageId": "1e62ea21d4aaacaf69b33cf4ecfa2e40",
+  "name": "ペドロ１世",
+  "kanaName": "ペドロ１せい",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "中世",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "残酷の戦旗",
+    "kanaName": "ざんこくのせんき",
+    "cost": "2",
+    "description": "【旗陣形】味方の武力が上がり、武力によるダメージを軽減し、琥煌ゲージが増加する旗陣形を設置する。さらに以下の短計を発動できる<br>短計・再設置【０．５】：一定時間後に自身の発動した旗陣形を自身の位置に移動させる",
+    "categories": [
+      "全体強化",
+      "陣形",
+      "短計",
+      "旗陣形"
+    ],
+    "time": "固定時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "7",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "槍術",
+      "shortName": "槍",
+      "description": "コストに応じて槍が長くなり、槍撃ダメージが上がります"
+    }
+  ],
+  "kabuki": "18",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=7a90c0fc6526ef1f98ae3133de0bf2e0",
+    "gameWiki": "https://eiketsudb.com/card/pedro-i/"
+  }
+}

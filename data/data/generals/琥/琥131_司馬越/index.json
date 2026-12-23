@@ -1,0 +1,52 @@
+{
+  "no": "琥131",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "724e777e871718f52c4eaf22a3aedeef",
+  "detailImageId": "1ce6c1a1c7dbe6fd359a05699b7168e6",
+  "name": "司馬越",
+  "kanaName": "しばえつ",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "2.0",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "琥煌の八裂",
+    "kanaName": "ここうのはちれつ",
+    "cost": "7",
+    "description": "【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>琥の味方の武力が上がり、剣豪であれば斬撃ダメージが上がる<br>３消費：さらに基本兵種アクションで敵城にダメージを与えるようになり、剣豪であれば斬撃ができるまでの時間が短くなる",
+    "categories": [
+      "全体強化",
+      "琥煌"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "6",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "伏兵",
+      "shortName": "伏",
+      "description": "敵軍視点から視認されない伏兵状態で開戦します。敵部隊と接触すると知力差によるダメージを与え、伏兵状態は解除されます"
+    },
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=724e777e871718f52c4eaf22a3aedeef",
+    "gameWiki": "https://eiketsudb.com/card/sima-yue/"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "no": "紫161",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "83eef0738a5092074c03b58df4f9f540",
+  "detailImageId": "d61963c0440c5611f3582d4688042756",
+  "name": "細川頼之",
+  "kanaName": "ほそかわよりゆき",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "中世",
+  "cost": "2.0",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "中夏無為",
+    "kanaName": "ちゅうかぶい",
+    "cost": "8",
+    "description": "【渾身】（発動時の士気が必要士気に近いほど効果が大きい）<br>紫の味方の武力が上がる。一定以上武力が上がると、さらに自身が斬撃を当てた敵の兵種アクションを一定時間封印し、最も武力の高い騎兵の味方の武力と移動速度が上がる",
+    "categories": [
+      "全体強化",
+      "渾身"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "7",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "18",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=83eef0738a5092074c03b58df4f9f540",
+    "gameWiki": "https://eiketsudb.com/card/hosokawa-yoriyuki/"
+  }
+}

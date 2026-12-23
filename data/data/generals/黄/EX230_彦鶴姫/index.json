@@ -1,0 +1,41 @@
+{
+  "no": "EX230",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "077bb22ef1f3a175710e491e38910689",
+  "detailImageId": "a6e9c649bb09014c63a3977690424862",
+  "name": "彦鶴姫",
+  "kanaName": "ひこつるひめ",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "1.0",
+  "unitType": "鉄砲隊",
+  "strat": {
+    "name": "満月の陣",
+    "kanaName": "まんげつのじん",
+    "cost": "5",
+    "description": "【陣形】（発動すると陣形が出現し、その中にいる間のみ効果が発生する。陣形は同時に複数発動できない）<br>味方の兵力が徐々に回復する。さらに対象の味方の黄熾ゲージの減少量が下がる",
+    "categories": [
+      "回復",
+      "陣形",
+      "黄熾"
+    ],
+    "time": "知力時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "2",
+  "intelligentzia": "5",
+  "skill": [],
+  "kabuki": "33",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=077bb22ef1f3a175710e491e38910689",
+    "gameWiki": "https://eiketsudb.com/card/hikotsuru-hime-ex/"
+  }
+}

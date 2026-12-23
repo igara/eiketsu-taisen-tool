@@ -1,0 +1,41 @@
+{
+  "no": "琥128",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "c080cad202188862add01a3d005b3069",
+  "detailImageId": "6df7c2c103009b0cdc0b7bbfb5edc210",
+  "name": "大野治長",
+  "kanaName": "おおのはるなが",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "琥煌の防護",
+    "kanaName": "ここうのぼうご",
+    "cost": "4",
+    "description": "【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>武力が上がり、武力によるダメージを軽減する",
+    "categories": [
+      "強化",
+      "琥煌"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "6",
+  "intelligentzia": "4",
+  "skill": [],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=c080cad202188862add01a3d005b3069",
+    "gameWiki": "https://eiketsudb.com/card/oono-harunaga/"
+  }
+}

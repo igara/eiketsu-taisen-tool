@@ -1,0 +1,47 @@
+{
+  "no": "琥136",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "f24d818c0f5149eadd4e9febcd76b6cc",
+  "detailImageId": "496912dcbfc896f786f14b75fd58b203",
+  "name": "楊艶",
+  "kanaName": "ようえん",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "後宮の艶花",
+    "kanaName": "こうきゅうのえんか",
+    "cost": "6",
+    "description": "琥の味方の武力が上がり、兵力が回復する。ただし琥煌ゲージが減少する。琥煌ゲージがない場合、効果が下がる",
+    "categories": [
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "5",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=f24d818c0f5149eadd4e9febcd76b6cc",
+    "gameWiki": "https://eiketsudb.com/card/yang-yan/"
+  }
+}

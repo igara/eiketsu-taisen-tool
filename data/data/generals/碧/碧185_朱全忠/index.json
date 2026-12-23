@@ -1,0 +1,46 @@
+{
+  "no": "碧185",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "31424572107217304915f2b0b90fac82",
+  "detailImageId": "64fe2dd8581922fbd8dfc114f39a2778",
+  "name": "朱全忠",
+  "kanaName": "しゅぜんちゅう",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "大梁帝の昏光",
+    "kanaName": "だいりょうていのこんこう",
+    "cost": "5",
+    "description": "碧の味方の武力が上がり、兵種アクションによるダメージを軽減する",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "8",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "9",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=31424572107217304915f2b0b90fac82",
+    "gameWiki": "https://eiketsudb.com/card/zhu-quanzhong/"
+  }
+}

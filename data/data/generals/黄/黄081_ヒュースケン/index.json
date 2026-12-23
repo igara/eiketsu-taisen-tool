@@ -1,0 +1,51 @@
+{
+  "no": "黄081",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "0ea2ada6099fd1788a751bb56a484518",
+  "detailImageId": "ac3394af0f7c1134efb2fc307c1418d7",
+  "name": "ヒュースケン",
+  "kanaName": "ヒュースケン",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "江戸･幕末",
+  "cost": "1.5",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "飛び込み",
+    "kanaName": "とびこみ",
+    "cost": "5",
+    "description": "敵に知力によるダメージを与え吹き飛ばす。ダメージは互いの知力で上下する",
+    "categories": [
+      "ダメージ"
+    ],
+    "time": "一瞬",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "4",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "復活",
+      "shortName": "活",
+      "description": "撤退した際、復活するために必要な時間が減少します"
+    },
+    {
+      "name": "黄熾",
+      "shortName": "黄",
+      "description": "黄熾ゲージが一定以上になると、武力と知力が上がります。黄熾ゲージは覇道の前進により増加し、時間経過で減少します"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=0ea2ada6099fd1788a751bb56a484518",
+    "gameWiki": "https://eiketsudb.com/card/heusken/"
+  }
+}

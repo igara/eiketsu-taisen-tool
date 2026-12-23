@@ -1,0 +1,46 @@
+{
+  "no": "黄088",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "790527141a9a33a3fc7f8d68eda09d34",
+  "detailImageId": "c87252a76615a384c61ce2e1290d37f8",
+  "name": "劉聡",
+  "kanaName": "りゅうそう",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "神童の曲芸",
+    "kanaName": "しんどうのきょくげい",
+    "cost": "4",
+    "description": "武力が上がる。この効果は戦場にいる特技「黄熾」を持つ味方部隊数が多いほど大きい。さらに移動速度が上がる。ただし武力が徐々に下がる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "7",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=790527141a9a33a3fc7f8d68eda09d34",
+    "gameWiki": "https://eiketsudb.com/card/liu-cong/"
+  }
+}

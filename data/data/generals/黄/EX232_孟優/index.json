@@ -1,0 +1,40 @@
+{
+  "no": "EX232",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "e1088d8f16a802ac617b597e742d154c",
+  "detailImageId": "f20d6da5fa749d87d4168c0e00f2a674",
+  "name": "孟優",
+  "kanaName": "もうゆう",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "象兵戦法",
+    "kanaName": "ぞうへいせんぽう",
+    "cost": "3",
+    "description": "【象兵】（一定距離を移動することで突進オーラを纏い、突進可能状態になる）<br>武力が上がり、兵種が象兵になる",
+    "categories": [
+      "強化",
+      "特殊"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "6",
+  "intelligentzia": "4",
+  "skill": [],
+  "kabuki": "4",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=e1088d8f16a802ac617b597e742d154c",
+    "gameWiki": "https://eiketsudb.com/card/meng-you-ex/"
+  }
+}

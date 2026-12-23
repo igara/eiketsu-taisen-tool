@@ -1,0 +1,53 @@
+{
+  "no": "紫154",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "9ce7a248a9fc9617ecfbf851e131c7d3",
+  "detailImageId": "0ec2e7748fb4cdd6891e7e502abc1ce2",
+  "name": "華佗",
+  "kanaName": "かだ",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "三国志",
+  "cost": "2.5",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "神医の執刀",
+    "kanaName": "しんいのしっとう",
+    "cost": "6",
+    "description": "【渾身】（発動時の士気が必要士気に近いほど効果が大きい）<br>紫の味方の武力が上がる。一定以上武力が上がると、さらに自身の兵力が徐々に回復し、知力による戦闘ダメージを与えるようになる",
+    "categories": [
+      "全体強化",
+      "回復",
+      "渾身"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "7",
+  "intelligentzia": "10",
+  "skill": [
+    {
+      "name": "伏兵",
+      "shortName": "伏",
+      "description": "敵軍視点から視認されない伏兵状態で開戦します。敵部隊と接触すると知力差によるダメージを与え、伏兵状態は解除されます"
+    },
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "30",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=9ce7a248a9fc9617ecfbf851e131c7d3",
+    "gameWiki": "https://eiketsudb.com/card/hua-tuo/"
+  }
+}

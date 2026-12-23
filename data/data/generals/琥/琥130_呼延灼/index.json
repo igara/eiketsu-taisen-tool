@@ -1,0 +1,46 @@
+{
+  "no": "琥130",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "088cca3fe1608e1e96ed5febd6b6c14a",
+  "detailImageId": "bbeb0a00089c0defb57f8dc5c0650691",
+  "name": "呼延灼",
+  "kanaName": "こえんしゃく",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "中世",
+  "cost": "2.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "蹂躙の星",
+    "kanaName": "じゅうりんのほし",
+    "cost": "7",
+    "description": "琥の味方の武力と移動速度が上がる。宿星状態であれば、さらにこの計略の必要士気が下がる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "8",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "宿星",
+      "shortName": "星",
+      "description": "宿星ゲージが一定以上になると、武力と知力が上がります。宿星ゲージは与えたダメージに応じて増加します"
+    }
+  ],
+  "kabuki": "11",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=088cca3fe1608e1e96ed5febd6b6c14a",
+    "gameWiki": "https://eiketsudb.com/card/koenshaku/"
+  }
+}

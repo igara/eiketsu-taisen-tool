@@ -2,7 +2,9 @@
   "no": "PL101",
   "appear": "第5弾-PL",
   "appearPatterns": [
-    "大戦スタンプキャンペーン: 26/01/14〜26/01/27"
+    "大戦スタンプキャンペーン: 26/01/14〜26/01/27",
+    "大戦スタンプキャンペーン: 26/10/21〜26/11/03",
+    "ポイントショップイベント: 26/12/23〜27/01/19"
   ],
   "id": "36a7c0225431cefab720b6f60582395c",
   "detailImageId": "2fbe68548f6086732163d3899e1cbcc2",
@@ -48,7 +50,7 @@
       "description": "兵種に応じて移動速度が上がります"
     }
   ],
-  "kabuki": "33",
+  "kabuki": "30",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=36a7c0225431cefab720b6f60582395c",
     "gameWiki": "https://eiketsudb.com/card/houjou-tokiyuki-nigewaka/"

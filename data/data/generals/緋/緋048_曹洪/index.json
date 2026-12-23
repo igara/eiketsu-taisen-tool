@@ -22,7 +22,7 @@
     "name": "百錬成鋼",
     "kanaName": "ひゃくれんせいこう",
     "cost": "5",
-    "description": "武力が上がり、斬撃ができるまでの時間が短くなる。さらに斬撃を敵に当てるたびに斬撃ダメージが上がる",
+    "description": "武力と移動速度が上がり、斬撃ができるまでの時間が短くなる。さらに斬撃を敵に当てるたびに斬撃ダメージが上がる",
     "categories": [
       "強化"
     ],
@@ -38,7 +38,7 @@
       "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
     }
   ],
-  "kabuki": "15",
+  "kabuki": "16",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=4861e46cff36e1dda9cc858a663e755b",
     "gameWiki": "https://eiketsudb.com/card/cao-hong/"

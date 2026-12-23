@@ -1,0 +1,52 @@
+{
+  "no": "琥137",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "f0d2a39e5dee63b6ac61d0cce3de6cd9",
+  "detailImageId": "c4982cc4966a93778b324d8021d5eb77",
+  "name": "淀の方",
+  "kanaName": "よどのかた",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "残煌の女王",
+    "kanaName": "ざんこうのじょおう",
+    "cost": "5",
+    "description": "【琥煌：最大消費６】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>敵の武力を下げる<br>３消費：さらに対象の敵が撤退すると敵城にダメージを与える<br>６消費：さらに対象の敵が撤退すると琥煌ゲージが増加する",
+    "categories": [
+      "妨害",
+      "琥煌"
+    ],
+    "time": "知力時間",
+    "range": "d33f30c325956b1f6363fb6ab0e8f973"
+  },
+  "power": "4",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=f0d2a39e5dee63b6ac61d0cce3de6cd9",
+    "gameWiki": "https://eiketsudb.com/card/yodo-no-kata/"
+  }
+}

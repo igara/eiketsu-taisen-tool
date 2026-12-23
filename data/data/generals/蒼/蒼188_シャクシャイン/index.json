@@ -1,0 +1,55 @@
+{
+  "no": "蒼188",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "da6354b2c185ffdb65bb4277b4765bbb",
+  "detailImageId": "c5ebfd16235eb81560d9c22beac57e72",
+  "name": "シャクシャイン",
+  "kanaName": "シャクシャイン",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "江戸･幕末",
+  "cost": "2.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "凍土の領域",
+    "kanaName": "とうどのりょういき",
+    "cost": "7",
+    "description": "【陣形】江戸･幕末の味方の武力が上がり、範囲内の敵にカウンターが発生する。カウンターは時間経過で減少し、０になるたびに対象の敵にダメージを与え、敵の場所が敵と味方の移動速度を下げ、兵種アクションを封印する氷地形になる。計略効果中の「シャクシャイン」は氷地形の効果を受けない",
+    "categories": [
+      "全体強化",
+      "妨害",
+      "ダメージ",
+      "特殊",
+      "陣形"
+    ],
+    "time": "知力時間",
+    "range": "835d82c080c58bce393f1afc6d49f455"
+  },
+  "power": "6",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    },
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=da6354b2c185ffdb65bb4277b4765bbb",
+    "gameWiki": "https://eiketsudb.com/card/shakushain/"
+  }
+}

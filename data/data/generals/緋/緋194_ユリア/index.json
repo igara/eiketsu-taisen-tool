@@ -1,0 +1,47 @@
+{
+  "no": "緋194",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "c0d6db2a728515e23e3186271fdbc700",
+  "detailImageId": "98845e796cd30f22c9a7ae97f32f547a",
+  "name": "ユリア",
+  "kanaName": "ユリア",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "古代",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "王子様の博愛",
+    "kanaName": "おうじさまのはくあい",
+    "cost": "3",
+    "description": "最も武力の高い緋の味方の武力が上がる。さらに対象の味方が騎兵であれば突撃を敵に当てるたびに兵力が回復するようになり、剣豪であれば移動しながら斬撃ができるようになる",
+    "categories": [
+      "強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "5",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "覇気",
+      "shortName": "覇",
+      "description": "武将コストに応じて覇気が溜まる量が増え、特技「覇気」を持つ武将の武将コスト合計に応じて英傑呼応のダメージが上がります"
+    }
+  ],
+  "kabuki": "30",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=c0d6db2a728515e23e3186271fdbc700",
+    "gameWiki": "https://eiketsudb.com/card/julia/"
+  }
+}

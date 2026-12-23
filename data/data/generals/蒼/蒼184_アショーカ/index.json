@@ -1,0 +1,54 @@
+{
+  "no": "蒼184",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "1895b0d91f1be1b68612aa6cd42835fc",
+  "detailImageId": "bcb75ab86bd3a83ff64e962528a1c123",
+  "name": "アショーカ",
+  "kanaName": "アショーカ",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "古代",
+  "cost": "2.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "転輪聖王の法",
+    "kanaName": "てんりんせいおうのダルマ",
+    "cost": "7",
+    "description": "蒼の味方の武力が上がり、２．５コスト以下の味方であれば敵と接触している間兵力が徐々に回復する。さらに自身が敵城に接触していない時に旋回操作を行うと接触すると武力によるダメージを与える戦輪が周回する櫓を設置する。ダメージは互いの武力で上下する。この操作は効果中に一度だけ使用できる。戦輪は自身の効果が終了するか、櫓が破壊されると消滅する",
+    "categories": [
+      "全体強化",
+      "回復",
+      "ダメージ",
+      "特殊"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "6",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    },
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=1895b0d91f1be1b68612aa6cd42835fc",
+    "gameWiki": "https://eiketsudb.com/card/asokah/"
+  }
+}

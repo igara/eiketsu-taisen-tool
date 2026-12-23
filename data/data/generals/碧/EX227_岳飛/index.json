@@ -1,0 +1,45 @@
+{
+  "no": "EX227",
+  "appear": "第6弾-EX",
+  "appearPatterns": [
+    "金剛石商店(バサラ石交換所): 26/12/16〜"
+  ],
+  "id": "ff0e4b3e65c5d2cf1283bf761bec7a98",
+  "detailImageId": "4f87d02873fb219fcbe7d90f8226ec5b",
+  "name": "岳飛",
+  "kanaName": "がくひ",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "3.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "尽忠報国",
+    "kanaName": "じんちゅうほうこく",
+    "cost": "7",
+    "description": "碧の味方の武力と知力が上がる。さらに自身は全方向に槍の無敵攻撃を行い、旋回操作を行うと、向いている方向に槍を投げるようになる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "9",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "8",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=ff0e4b3e65c5d2cf1283bf761bec7a98",
+    "gameWiki": "https://eiketsudb.com/card/gakuhi-ex/"
+  }
+}

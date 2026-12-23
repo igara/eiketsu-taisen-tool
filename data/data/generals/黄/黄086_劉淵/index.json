@@ -1,0 +1,48 @@
+{
+  "no": "黄086",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "403c6a0e48b018a9c8d4a1389bb7fdc3",
+  "detailImageId": "3391945fca7a41e7e995969769b8567c",
+  "name": "劉淵",
+  "kanaName": "りゅうえん",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "2.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "夷狄の祝祭",
+    "kanaName": "いてきのしゅくさい",
+    "cost": "6",
+    "description": "黄の味方の武力が上がる。さらに効果終了時に自身が撤退していない場合、効果中に対象の味方が撃破した敵部隊数に応じて、対象の味方に追加効果が発生する<br>１部隊：黄熾ゲージが増加する<br>２部隊：兵力が回復し、黄熾ゲージが増加する<br>３部隊以上：武力が一定時間上がり、兵力が回復する。さらに黄熾ゲージが増加する",
+    "categories": [
+      "全体強化",
+      "回復",
+      "黄熾"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "7",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=403c6a0e48b018a9c8d4a1389bb7fdc3",
+    "gameWiki": "https://eiketsudb.com/card/liu-yuan/"
+  }
+}

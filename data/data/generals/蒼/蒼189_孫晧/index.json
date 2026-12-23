@@ -1,0 +1,51 @@
+{
+  "no": "蒼189",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "e2eb6433961f12d96d02a9621cbfe081",
+  "detailImageId": "9329814b1c2dd757ae126cb974d5d178",
+  "name": "孫晧",
+  "kanaName": "そんこう",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "三国志",
+  "cost": "2.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "狂乱の号令",
+    "kanaName": "きょうらんのごうれい",
+    "cost": "5",
+    "description": "蒼の味方の武力が上がる。ただし対象の味方が攻撃している敵に自身が攻撃している間、対象の味方全ての武力が下がる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "7",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "復活",
+      "shortName": "活",
+      "description": "撤退した際、復活するために必要な時間が減少します"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=e2eb6433961f12d96d02a9621cbfe081",
+    "gameWiki": "https://eiketsudb.com/card/sun-hao/"
+  }
+}

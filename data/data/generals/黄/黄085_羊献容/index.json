@@ -1,0 +1,51 @@
+{
+  "no": "黄085",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "d511a6c4d7128139799f171738b2f382",
+  "detailImageId": "c27bbb65273dfaf13a79053e16423d66",
+  "name": "羊献容",
+  "kanaName": "ようけんよう",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "渡世の独楽遊び",
+    "kanaName": "とせいのこまあそび",
+    "cost": "3",
+    "description": "武力が上がり、矢を当てている敵の武力を下げる。この計略の効果は一定回数まで計略を発動するたびに大きくなる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=d511a6c4d7128139799f171738b2f382",
+    "gameWiki": "https://eiketsudb.com/card/yang-xianrong/"
+  }
+}

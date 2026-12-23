@@ -1,0 +1,54 @@
+{
+  "no": "黄089",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "9021647d618d6957fb93121d698f00a1",
+  "detailImageId": "64bf2637edbf3a97e20cafc6907495c7",
+  "name": "劉曜",
+  "kanaName": "りゅうよう",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "2.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "神射の鞦韆",
+    "kanaName": "しんしゃのしゅうせん",
+    "cost": "6",
+    "description": "【陣形】自身の武力と弓攻撃のダメージが上がり、敵を撃破するたびに自身の黄熾ゲージが増加する。さらに敵の武力と移動速度を下げ、陣形の効果を受けている敵全てに弓攻撃を行うようになる。ただし陣形の効果を受けていない敵が弓攻撃の対象にならなくなる",
+    "categories": [
+      "強化",
+      "妨害",
+      "陣形",
+      "黄熾"
+    ],
+    "time": "知力時間",
+    "range": "84add373fd45131ded301f72967b093a"
+  },
+  "power": "7",
+  "intelligentzia": "3",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    },
+    {
+      "name": "黄熾",
+      "shortName": "黄",
+      "description": "黄熾ゲージが一定以上になると、武力と知力が上がります。黄熾ゲージは覇道の前進により増加し、時間経過で減少します"
+    }
+  ],
+  "kabuki": "18",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=9021647d618d6957fb93121d698f00a1",
+    "gameWiki": "https://eiketsudb.com/card/liu-yao/"
+  }
+}

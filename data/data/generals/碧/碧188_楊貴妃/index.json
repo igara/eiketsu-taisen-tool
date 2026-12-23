@@ -1,0 +1,60 @@
+{
+  "no": "碧188",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "99759361f3bec9ca6dbe703c5bd7eaa1",
+  "detailImageId": "d5a62e9f90386830c976f5b74b8b416d",
+  "name": "楊貴妃",
+  "kanaName": "ようきひ",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "比翼連理",
+    "kanaName": "ひよくれんり",
+    "cost": "6",
+    "description": "【陣形】移動速度が上がり、自身が移動する範囲が碧の味方の武力と知力が上がる陣形になる。さらに以下の短計を発動できる。ただし効果終了時に一定時間計略を使用できなくなる<br>短計・霓裳羽衣【２】：接触した敵の武力と移動速度を下げる波紋を発生させる。さらに敵が自身の波紋に接触すると、範囲内の味方の武力と知力が上がる",
+    "categories": [
+      "強化",
+      "全体強化",
+      "妨害",
+      "陣形",
+      "短計"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "4",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    },
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=99759361f3bec9ca6dbe703c5bd7eaa1",
+    "gameWiki": "https://eiketsudb.com/card/youkihi/"
+  }
+}

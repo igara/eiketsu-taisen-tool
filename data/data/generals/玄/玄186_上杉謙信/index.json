@@ -1,0 +1,52 @@
+{
+  "no": "玄186",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "70013b1bfdbe999458ef35ae1fb9ce1b",
+  "detailImageId": "63767c058f3de9516771dbde17d0f2de",
+  "name": "上杉謙信",
+  "kanaName": "うえすぎけんしん",
+  "color": {
+    "name": "玄",
+    "r": "99",
+    "g": "98",
+    "b": "97"
+  },
+  "period": "戦国",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "車懸りの采配",
+    "kanaName": "くるまがかりのさいはい",
+    "cost": "7",
+    "description": "玄の味方の武力と移動速度が上がる。ただし自身を除く味方の兵力が徐々に減少する。旋回操作を行うと代わりに一定時間玄の味方の武力が上がり、兵力が徐々に回復する。ただし自身を除く味方の移動速度が下がる。この操作は効果中に一度だけ使用できる",
+    "categories": [
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "7",
+  "intelligentzia": "10",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=70013b1bfdbe999458ef35ae1fb9ce1b",
+    "gameWiki": "https://eiketsudb.com/card/uesugi-kenshin-2/"
+  }
+}

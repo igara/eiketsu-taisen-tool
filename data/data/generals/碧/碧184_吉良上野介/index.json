@@ -1,0 +1,46 @@
+{
+  "no": "碧184",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "72a45de3264b3673512fe59700d557fb",
+  "detailImageId": "92a3cd7e196690c4090a9074f33caac4",
+  "name": "吉良上野介",
+  "kanaName": "きらこうずけのすけ",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "江戸･幕末",
+  "cost": "2.5",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "刃傷松の廊下",
+    "kanaName": "にんじょうまつのろうか",
+    "cost": "5",
+    "description": "武力が上がる。さらに兵力が一定量減るたびに武力が上がる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=72a45de3264b3673512fe59700d557fb",
+    "gameWiki": "https://eiketsudb.com/card/kira-kouzukenosuke/"
+  }
+}
