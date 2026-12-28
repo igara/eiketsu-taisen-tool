@@ -1,0 +1,52 @@
+{
+  "no": "緋192",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "08ff00525dfbcd0511ceecdc9a41ace3",
+  "detailImageId": "ef201f17eb855a1bf39d9e5afbdda0d1",
+  "name": "ポンペイウス",
+  "kanaName": "ポンペイウス",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "古代",
+  "cost": "3.5",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "偉大なる征圧",
+    "kanaName": "いだいなるせいあつ",
+    "cost": "6",
+    "description": "武力と知力が上がり、兵力が回復する。さらに攻城するたびに武力と攻城力が上がる",
+    "categories": [
+      "強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "10",
+  "intelligentzia": "10",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "8",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=08ff00525dfbcd0511ceecdc9a41ace3",
+    "gameWiki": "https://eiketsudb.com/card/pompey/"
+  }
+}

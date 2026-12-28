@@ -1,0 +1,52 @@
+{
+  "no": "琥127",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "3823c9da98e5913fd66224a8c7c46dc1",
+  "detailImageId": "6c2dc201f262f3dcde852092d54e2b5b",
+  "name": "大石りく",
+  "kanaName": "おおいしりく",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "江戸･幕末",
+  "cost": "1.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "滅煌の押掛",
+    "kanaName": "めっこうのおしかけ",
+    "cost": "3",
+    "description": "兵力が上限を超えて回復し、乱戦中も攻城ゲージが増えるようになる。この計略は敵城に接触している時のみ使用できる。ただし琥煌ゲージが減少する。琥煌ゲージがない場合、効果が下がる",
+    "categories": [
+      "強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "復活",
+      "shortName": "活",
+      "description": "撤退した際、復活するために必要な時間が減少します"
+    },
+    {
+      "name": "覇気",
+      "shortName": "覇",
+      "description": "武将コストに応じて覇気が溜まる量が増え、特技「覇気」を持つ武将の武将コスト合計に応じて英傑呼応のダメージが上がります"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=3823c9da98e5913fd66224a8c7c46dc1",
+    "gameWiki": "https://eiketsudb.com/card/ooishi-riku/"
+  }
+}

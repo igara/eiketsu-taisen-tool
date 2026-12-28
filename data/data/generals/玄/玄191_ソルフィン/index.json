@@ -1,0 +1,54 @@
+{
+  "no": "玄191",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "fe21264a70fa7610b09c594909049ce4",
+  "detailImageId": "9b19712609a7faee62d9670b9b6763f7",
+  "name": "ソルフィン",
+  "kanaName": "ソルフィン",
+  "color": {
+    "name": "玄",
+    "r": "99",
+    "g": "98",
+    "b": "97"
+  },
+  "period": "中世",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "侠気の戦旗",
+    "kanaName": "きょうきのせんき",
+    "cost": "4",
+    "description": "【旗陣形】味方の武力が上がる旗陣形を設置する。さらに発動時自軍の旗陣形が一定以上かつ自身が味方の旗陣形の効果を受けている時自身の武力と移動速度が上がり、槍が長くなり、槍撃が複数部隊に当たり、槍撃で敵城にダメージを与える。さらに以下の短計を発動できる<br>短計・再設置【０．５】：一定時間後に自身の発動した旗陣形を自身の位置に移動させる",
+    "categories": [
+      "全体強化",
+      "陣形",
+      "短計",
+      "旗陣形"
+    ],
+    "time": "固定時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "9",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=fe21264a70fa7610b09c594909049ce4",
+    "gameWiki": "https://eiketsudb.com/card/thorfinn-karlsefni/"
+  }
+}

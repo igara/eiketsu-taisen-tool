@@ -1,0 +1,53 @@
+{
+  "no": "PL136",
+  "appear": "第6弾-PL",
+  "appearPatterns": [
+    "大戦スタンプキャンペーン: 26/12/23〜27/01/05"
+  ],
+  "id": "fb3356d065ce4801508e25391f7012fa",
+  "detailImageId": "b4dde8b9b4bc398f167f0ed9f19008cb",
+  "name": "北条時行",
+  "kanaName": "ほうじょうときゆき",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "中世",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "生存本能の怪物",
+    "kanaName": "せいぞんほんのうのかいぶつ",
+    "cost": "4",
+    "description": "武力と速度が上がり、移動しながら弓攻撃を行う。さらに１部隊に一度、接触した味方の速度が上がり「逃」が出現し、以下の短計を発動できるが、終了時に一定時間計略を使用できない<br>短計・押し捻り【０．５】：最も近い「逃」がある味方の位置に瞬間移動し、元の位置に貫通する矢を発射する。矢のダメージは互いの武力で上下し、移動先の味方の「逃」は消滅する",
+    "categories": [
+      "強化",
+      "全体強化",
+      "ダメージ",
+      "短計"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "伏兵",
+      "shortName": "伏",
+      "description": "敵軍視点から視認されない伏兵状態で開戦します。敵部隊と接触すると知力差によるダメージを与え、伏兵状態は解除されます"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "30",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=fb3356d065ce4801508e25391f7012fa",
+    "gameWiki": "https://eiketsudb.com/card/houjou-tokiyuki-2-nigewaka/"
+  }
+}

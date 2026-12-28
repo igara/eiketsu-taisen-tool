@@ -1,0 +1,46 @@
+{
+  "no": "紫150",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "a5e3943266c30a596ffb91ab5446e621",
+  "detailImageId": "00aa8b17b68abfa245db3dc285b06e21",
+  "name": "悪来",
+  "kanaName": "あくらい",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "古代",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "蛮勇の灯",
+    "kanaName": "ばんゆうのひ",
+    "cost": "4",
+    "description": "武力と知力が上がる。ただし効果終了時に撤退する",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "1",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=a5e3943266c30a596ffb91ab5446e621",
+    "gameWiki": "https://eiketsudb.com/card/akurai/"
+  }
+}

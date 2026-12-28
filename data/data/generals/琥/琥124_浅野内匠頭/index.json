@@ -1,0 +1,52 @@
+{
+  "no": "琥124",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "f9980891f76a8865b2ffbdaeb613d583",
+  "detailImageId": "88dfe82cc86a218ddc6b0a8dabb547e2",
+  "name": "浅野内匠頭",
+  "kanaName": "あさのたくみのかみ",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "江戸･幕末",
+  "cost": "2.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "赤穂事件",
+    "kanaName": "あこうじけん",
+    "cost": "5",
+    "description": "最も武力の低い敵に武力によるダメージを与える。ダメージは互いの武力で上下する。さらに琥の味方の武力が上がる。琥煌ゲージが２の場合、さらに知力が上がる。ただし自身は撤退する",
+    "categories": [
+      "全体強化",
+      "ダメージ"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "6",
+  "intelligentzia": "7",
+  "skill": [
+    {
+      "name": "伏兵",
+      "shortName": "伏",
+      "description": "敵軍視点から視認されない伏兵状態で開戦します。敵部隊と接触すると知力差によるダメージを与え、伏兵状態は解除されます"
+    },
+    {
+      "name": "大兵",
+      "shortName": "兵",
+      "description": "特技「大兵」を持つ武将と同じ時代の武将コスト合計に応じて最大兵力が上がります"
+    }
+  ],
+  "kabuki": "30",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=f9980891f76a8865b2ffbdaeb613d583",
+    "gameWiki": "https://eiketsudb.com/card/asano-takumi-no-kami/"
+  }
+}

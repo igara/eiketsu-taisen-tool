@@ -1,0 +1,47 @@
+{
+  "no": "蒼193",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "61f7db61db7b71778a09510547788937",
+  "detailImageId": "30e808850340fde7484e3a1c673f26c5",
+  "name": "陸機",
+  "kanaName": "りくき",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "望郷の弁論",
+    "kanaName": "ぼうきょうのべんろん",
+    "cost": "3",
+    "description": "自身と、自身を除く最も武力の高い蒼の味方の武力が上がる。さらに計略効果中に自軍の士気を消費することで再度計略を発動できる。再度計略を発動した場合、自身と１回目の対象の味方を繋ぐ範囲内の敵の武力を下げる。２回目の計略を発動もしくは自身への効果が終了した時に１回目の計略効果は終了する",
+    "categories": [
+      "全体強化",
+      "妨害"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "5",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "覇気",
+      "shortName": "覇",
+      "description": "武将コストに応じて覇気が溜まる量が増え、特技「覇気」を持つ武将の武将コスト合計に応じて英傑呼応のダメージが上がります"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=61f7db61db7b71778a09510547788937",
+    "gameWiki": "https://eiketsudb.com/card/lu-ji/"
+  }
+}

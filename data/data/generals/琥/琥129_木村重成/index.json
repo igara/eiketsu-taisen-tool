@@ -1,0 +1,47 @@
+{
+  "no": "琥129",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "0e5ecf6abd1dbd6ae9ce87dc7cc9f7c4",
+  "detailImageId": "ea3743d73002a3b0bd39f5b4227ccf64",
+  "name": "木村重成",
+  "kanaName": "きむらしげなり",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "戦国",
+  "cost": "2.5",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "兜香の決意",
+    "kanaName": "とうこうのけつい",
+    "cost": "5",
+    "description": "武力と移動速度と槍撃ダメージが上がり、兵力が徐々に回復する。ただし琥煌ゲージが徐々に減少し、琥煌ゲージが０になるとこの計略の全ての効果は終了する",
+    "categories": [
+      "強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "48",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=0e5ecf6abd1dbd6ae9ce87dc7cc9f7c4",
+    "gameWiki": "https://eiketsudb.com/card/kimura-shigenari/"
+  }
+}

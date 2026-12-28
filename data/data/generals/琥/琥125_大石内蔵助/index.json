@@ -1,0 +1,47 @@
+{
+  "no": "琥125",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "d0566d039737f5285e95f641015886b2",
+  "detailImageId": "094d865ae6496f0a7a9fd0e40e5e7927",
+  "name": "大石内蔵助",
+  "kanaName": "おおいしくらのすけ",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "江戸･幕末",
+  "cost": "2.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "討ち入り",
+    "kanaName": "うちいり",
+    "cost": "6",
+    "description": "【陣形】（発動すると陣形が出現し、その中にいる間のみ効果が発生する。陣形は同時に複数発動できない）<br>琥の味方の武力が上がる。琥煌ゲージが２の場合、さらに攻城力が上がり、２コストの味方が撤退中は、さらに武力が上がる",
+    "categories": [
+      "全体強化",
+      "陣形"
+    ],
+    "time": "知力時間",
+    "range": "047872422760a276ec76b4e944192c08"
+  },
+  "power": "8",
+  "intelligentzia": "9",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=d0566d039737f5285e95f641015886b2",
+    "gameWiki": "https://eiketsudb.com/card/ooishi-kuranosuke/"
+  }
+}

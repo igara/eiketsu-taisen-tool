@@ -1,0 +1,47 @@
+{
+  "no": "玄192",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "748e6c463e97ff81247df947347a03a4",
+  "detailImageId": "4bbf75ed9c74d0241b42daccfc4c6bff",
+  "name": "伊達宗城",
+  "kanaName": "だてむねなり",
+  "color": {
+    "name": "玄",
+    "r": "99",
+    "g": "98",
+    "b": "97"
+  },
+  "period": "江戸･幕末",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "泰西の砲火",
+    "kanaName": "たいせいのほうか",
+    "cost": "3",
+    "description": "【竜騎馬】（速度を保った状態で一定距離を移動することで竜突オーラを纏い、竜突可能状態になる。さらに移動しながら扇状の範囲に竜射を行うようになる）<br>武力が上がり、兵種が竜騎馬になる。さらに知力による戦闘ダメージを与えるようになる",
+    "categories": [
+      "強化",
+      "特殊"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "8",
+  "skill": [
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=748e6c463e97ff81247df947347a03a4",
+    "gameWiki": "https://eiketsudb.com/card/date-munenari/"
+  }
+}

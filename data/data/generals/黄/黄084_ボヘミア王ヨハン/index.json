@@ -1,0 +1,46 @@
+{
+  "no": "黄084",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "ab2fa4e047c0c8535e7c5bbad2c1f8ed",
+  "detailImageId": "7ee2bae87496212713c9b0e910dca2d1",
+  "name": "ボヘミア王ヨハン",
+  "kanaName": "ボヘミアおうヨハン",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "中世",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "無光の進軍",
+    "kanaName": "むこうのしんぐん",
+    "cost": "6",
+    "description": "黄の味方の武力が上がり、覇気が溜まる量が増える。さらに自身の武力と移動速度と槍撃ダメージが上がる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "624fa4796fc2f337fd9f51c9a11535d7"
+  },
+  "power": "7",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "3",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=ab2fa4e047c0c8535e7c5bbad2c1f8ed",
+    "gameWiki": "https://eiketsudb.com/card/john-of-bohemia/"
+  }
+}

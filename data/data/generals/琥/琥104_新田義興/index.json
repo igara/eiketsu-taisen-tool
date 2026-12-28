@@ -21,7 +21,7 @@
   "strat": {
     "name": "神霊の狂戦士",
     "kanaName": "しんれいのきょうせんし",
-    "cost": "6",
+    "cost": "5",
     "description": "【琥煌：最大消費３】（計略発動時に消費した琥煌ゲージに応じて効果が変わる。発動後に琥煌ゲージが増加する）<br>武力と移動速度が上がる<br>３消費：突撃を敵に当てるたびに武力が上がり、一定以上武力が上がると突撃を当てた敵がいる場所に武力によるダメージを与える。ダメージは互いの武力で上下する",
     "categories": [
       "強化",
@@ -45,7 +45,7 @@
       "description": "兵種に応じて移動速度が上がります"
     }
   ],
-  "kabuki": "8",
+  "kabuki": "24",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=2da11d0645309fdecee2947aea03549c",
     "gameWiki": "https://eiketsudb.com/card/nitta-yoshioki/"

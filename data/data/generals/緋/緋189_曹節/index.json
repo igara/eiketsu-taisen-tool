@@ -1,0 +1,52 @@
+{
+  "no": "緋189",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "8542048a74b429c2d648d0b8c025db95",
+  "detailImageId": "6a5544c9aa65935efa3a1e644062a3e5",
+  "name": "曹節",
+  "kanaName": "そうせつ",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "三国志",
+  "cost": "1.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "拒絶の勅命",
+    "kanaName": "きょぜつのちょくめい",
+    "cost": "4",
+    "description": "自身に最も近い敵に武力によるダメージを与えて吹き飛ばす。ダメージは互いの武力で上下する。さらに最も武力の高い弓兵の味方の武力と射程距離が上がる",
+    "categories": [
+      "強化",
+      "ダメージ"
+    ],
+    "time": "知力時間",
+    "range": "3d7d5fccededdad7f86b9d91b87703de"
+  },
+  "power": "1",
+  "intelligentzia": "5",
+  "skill": [
+    {
+      "name": "伏兵",
+      "shortName": "伏",
+      "description": "敵軍視点から視認されない伏兵状態で開戦します。敵部隊と接触すると知力差によるダメージを与え、伏兵状態は解除されます"
+    },
+    {
+      "name": "防柵",
+      "shortName": "柵",
+      "description": "敵部隊の動きを阻害する障害物「柵」を部隊前方に配置した状態で開戦します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=8542048a74b429c2d648d0b8c025db95",
+    "gameWiki": "https://eiketsudb.com/card/cao-jie/"
+  }
+}

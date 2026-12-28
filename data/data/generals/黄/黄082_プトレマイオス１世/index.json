@@ -1,0 +1,41 @@
+{
+  "no": "黄082",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "f344377baf4b9404214c2bc9bc234758",
+  "detailImageId": "e7934f5ce9c3cd761a52502cbe78f2bc",
+  "name": "プトレマイオス１世",
+  "kanaName": "プトレマイオス１せい",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "古代",
+  "cost": "2.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "融合神の大灯台",
+    "kanaName": "ゆうごうしんのだいとうだい",
+    "cost": "5",
+    "description": "【拠点】（発動すると弓攻撃を行う拠点が設置される。拠点は同時に複数設置できず、耐久力が０になると破壊される）<br>この拠点からの弓攻撃は射程距離が上がり、敵に知力による戦闘ダメージを与えるようになる。さらに一定時間ごとに拠点から接触した敵の武力と知力を下げる波紋が発生する",
+    "categories": [
+      "妨害",
+      "拠点"
+    ],
+    "time": "一瞬",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "7",
+  "intelligentzia": "10",
+  "skill": [],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=f344377baf4b9404214c2bc9bc234758",
+    "gameWiki": "https://eiketsudb.com/card/ptolemy-i/"
+  }
+}

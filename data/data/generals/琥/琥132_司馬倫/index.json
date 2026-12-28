@@ -1,0 +1,46 @@
+{
+  "no": "琥132",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "53f03ff683682a091a490ca30f1f48bd",
+  "detailImageId": "ba0fd0cdd72a52b7c815795ffdba5aff",
+  "name": "司馬倫",
+  "kanaName": "しばりん",
+  "color": {
+    "name": "琥",
+    "r": "255",
+    "g": "120",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "1.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "貪狼の独裁",
+    "kanaName": "どんろうのどくさい",
+    "cost": "3",
+    "description": "武力と移動速度が上がる。この効果は前回発動した自軍の計略【琥煌】で消費した琥煌ゲージが多いほど大きい",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "2",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "先陣",
+      "shortName": "先",
+      "description": "開戦から一定時間、武力と知力が上がります"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=53f03ff683682a091a490ca30f1f48bd",
+    "gameWiki": "https://eiketsudb.com/card/sima-lun/"
+  }
+}
