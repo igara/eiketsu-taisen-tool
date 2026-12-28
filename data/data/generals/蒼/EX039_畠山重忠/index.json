@@ -21,7 +21,7 @@
   "strat": {
     "name": "英俊豪傑",
     "kanaName": "えいしゅんごうけつ",
-    "cost": "5",
+    "cost": "4",
     "description": "武力と移動速度が上がり、迎撃ダメージと迎撃・斬撃による速度低下を受けなくなる。味方の陣形の効果を受けている時に計略を発動すると、代わりに武力と知力が上がり、兵力が上限を超えて回復する",
     "categories": [
       "強化",
@@ -44,7 +44,7 @@
       "description": "開戦から一定時間、武力と知力が上がります"
     }
   ],
-  "kabuki": "16",
+  "kabuki": "24",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=40b13ca3c68d7dc8f3fbc76ab044321b",
     "gameWiki": "https://eiketsudb.com/card/hatakeyama-shigetada-ex/"

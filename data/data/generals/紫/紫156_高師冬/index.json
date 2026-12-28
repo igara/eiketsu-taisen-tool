@@ -1,0 +1,46 @@
+{
+  "no": "紫156",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "4fd297fa051626733603f9cee7aa457c",
+  "detailImageId": "5dc5d867e52ff72d71ec73b530b35425",
+  "name": "高師冬",
+  "kanaName": "こうのもろふゆ",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "中世",
+  "cost": "2.0",
+  "unitType": "剣豪",
+  "strat": {
+    "name": "報仇雪恨",
+    "kanaName": "ほうきゅうせっこん",
+    "cost": "5",
+    "description": "武力と移動速度が上がり、斬撃ができるまでの時間が短くなる。さらに敵を撃破するたびに自軍の士気が上がる。ただし撤退すると自軍の士気が下がる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "8",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "復活",
+      "shortName": "活",
+      "description": "撤退した際、復活するために必要な時間が減少します"
+    }
+  ],
+  "kabuki": "8",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=4fd297fa051626733603f9cee7aa457c",
+    "gameWiki": "https://eiketsudb.com/card/kouno-morofuyu/"
+  }
+}

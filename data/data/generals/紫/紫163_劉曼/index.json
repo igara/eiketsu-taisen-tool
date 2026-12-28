@@ -1,0 +1,51 @@
+{
+  "no": "紫163",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "38d1a230d099d86cd3c40b572c90da04",
+  "detailImageId": "f94d96e3058b483e2b4d0aaf58d47eb1",
+  "name": "劉曼",
+  "kanaName": "りゅうまん",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "三国志",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "窮地の声援",
+    "kanaName": "きゅうちのせいえん",
+    "cost": "5",
+    "description": "紫の味方の武力が上がる。敵軍の士気が一定以上の場合、さらに移動速度が上がる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "5",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=38d1a230d099d86cd3c40b572c90da04",
+    "gameWiki": "https://eiketsudb.com/card/liu-man/"
+  }
+}

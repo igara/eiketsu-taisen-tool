@@ -1,0 +1,40 @@
+{
+  "no": "碧190",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "2d94abe8aceafc706a041f2385664fc8",
+  "detailImageId": "0eafee2c354b9e82d4bef0941476fae0",
+  "name": "李白",
+  "kanaName": "りはく",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "1.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "将進酒",
+    "kanaName": "しょうしんしゅ",
+    "cost": "3",
+    "description": "最も武力の高い碧の味方の武力と知力が上がる。ただしランダムに移動する",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "d33f30c325956b1f6363fb6ab0e8f973"
+  },
+  "power": "3",
+  "intelligentzia": "6",
+  "skill": [],
+  "kabuki": "12",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=2d94abe8aceafc706a041f2385664fc8",
+    "gameWiki": "https://eiketsudb.com/card/li-bai/"
+  }
+}

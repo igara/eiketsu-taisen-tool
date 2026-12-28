@@ -1,0 +1,41 @@
+{
+  "no": "碧191",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "b1a6ca1061b23760d8b45139e1f1ddd1",
+  "detailImageId": "50a18eb2f44b51cb85539ff943c57f2a",
+  "name": "劉太妃",
+  "kanaName": "りゅうたいひ",
+  "color": {
+    "name": "碧",
+    "r": "0",
+    "g": "115",
+    "b": "50"
+  },
+  "period": "中世",
+  "cost": "1.0",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "特製お注射！",
+    "kanaName": "とくせいおちゅうしゃ",
+    "cost": "5",
+    "description": "碧の味方の武力が上がり、兵力が減少する。さらに一定時間後に武力が上がり、兵力が回復する",
+    "categories": [
+      "全体強化",
+      "回復"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "2",
+  "intelligentzia": "8",
+  "skill": [],
+  "kabuki": "15",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=b1a6ca1061b23760d8b45139e1f1ddd1",
+    "gameWiki": "https://eiketsudb.com/card/liu-taifei/"
+  }
+}

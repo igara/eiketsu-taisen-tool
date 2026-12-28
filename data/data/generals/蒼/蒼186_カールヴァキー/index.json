@@ -1,0 +1,53 @@
+{
+  "no": "蒼186",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "64505d4949fbd878b84ea45e8c0fff2a",
+  "detailImageId": "e04d12d5fd6cb021e36e6aadb815557b",
+  "name": "カールヴァキー",
+  "kanaName": "カールヴァキー",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "古代",
+  "cost": "1.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "愛の給仕",
+    "kanaName": "あいのきゅうじ",
+    "cost": "4",
+    "description": "移動速度が上がり、旋回操作を行うと向いている方向に跳躍を行うようになる。跳躍中は計略の対象にならなくなり、着地時に味方の兵力が回復する",
+    "categories": [
+      "強化",
+      "回復",
+      "特殊"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "5",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    },
+    {
+      "name": "先陣",
+      "shortName": "先",
+      "description": "開戦から一定時間、武力と知力が上がります"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=64505d4949fbd878b84ea45e8c0fff2a",
+    "gameWiki": "https://eiketsudb.com/card/karuvaki/"
+  }
+}

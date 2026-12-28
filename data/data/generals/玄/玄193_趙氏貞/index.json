@@ -1,0 +1,58 @@
+{
+  "no": "玄193",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "78ec86e31590395765e19367208fa1fa",
+  "detailImageId": "92c519f5d210f32f46d84ae6b1cad608",
+  "name": "趙氏貞",
+  "kanaName": "ちょうしてい",
+  "color": {
+    "name": "玄",
+    "r": "99",
+    "g": "98",
+    "b": "97"
+  },
+  "period": "三国志",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "戦処女の震撃",
+    "kanaName": "いくさおとめのしんげき",
+    "cost": "5",
+    "description": "【象兵】（一定距離を移動することで突進オーラを纏い、突進可能状態になる）<br>武力が上がり、兵種が象兵になる。さらに突進オーラ中に旋回操作を行うと、範囲内の敵に武力によるダメージを与え、武力を一定時間下げる震撃を行うようになる。ダメージは互いの武力で上下する",
+    "categories": [
+      "強化",
+      "ダメージ",
+      "特殊"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "7",
+  "intelligentzia": "2",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    },
+    {
+      "name": "先陣",
+      "shortName": "先",
+      "description": "開戦から一定時間、武力と知力が上がります"
+    },
+    {
+      "name": "疾駆",
+      "shortName": "疾",
+      "description": "兵種に応じて移動速度が上がります"
+    }
+  ],
+  "kabuki": "24",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=78ec86e31590395765e19367208fa1fa",
+    "gameWiki": "https://eiketsudb.com/card/zhao-shi-zhen/"
+  }
+}

@@ -2,7 +2,9 @@
   "no": "PL103",
   "appear": "第5弾-PL",
   "appearPatterns": [
-    "大戦スタンプキャンペーン: 26/01/14〜26/01/27"
+    "大戦スタンプキャンペーン: 26/01/14〜26/01/27",
+    "大戦スタンプキャンペーン: 26/10/21〜26/11/03",
+    "ポイントショップイベント: 26/12/23〜27/01/19"
   ],
   "id": "88d52d62a244fb88ef55fc656a995e28",
   "detailImageId": "87189096de07a980b81d2d81edbb1ff4",
@@ -42,7 +44,7 @@
       "description": "コストに応じて槍が長くなり、槍撃ダメージが上がります"
     }
   ],
-  "kabuki": "12",
+  "kabuki": "6",
   "url": {
     "official": "https://eiketsu-taisen.net/datalist/?s=general&c=88d52d62a244fb88ef55fc656a995e28",
     "gameWiki": "https://eiketsudb.com/card/ayako-nigewaka/"

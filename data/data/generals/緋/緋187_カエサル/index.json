@@ -1,0 +1,46 @@
+{
+  "no": "緋187",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "ddb4180fa9fa41f8076944f849807e90",
+  "detailImageId": "5f050b0c7325ff6b2597b21150d8e35a",
+  "name": "カエサル",
+  "kanaName": "カエサル",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "古代",
+  "cost": "2.5",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "賽は投げられた",
+    "kanaName": "さいはなげられた",
+    "cost": "6",
+    "description": "古代の味方の武力が上がる。さらに自身の移動速度が上がり、突撃を当てた敵の移動速度を一定時間下げる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "8",
+  "intelligentzia": "10",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "48",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=ddb4180fa9fa41f8076944f849807e90",
+    "gameWiki": "https://eiketsudb.com/card/caesar/"
+  }
+}

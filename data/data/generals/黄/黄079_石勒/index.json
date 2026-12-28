@@ -1,0 +1,46 @@
+{
+  "no": "黄079",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "6f776d7a6929860855a71525011b3318",
+  "detailImageId": "a76ac8faa95cfc9db0a10e4075b83a90",
+  "name": "石勒",
+  "kanaName": "せきろく",
+  "color": {
+    "name": "黄",
+    "r": "255",
+    "g": "255",
+    "b": "0"
+  },
+  "period": "三国志",
+  "cost": "2.0",
+  "unitType": "騎兵",
+  "strat": {
+    "name": "磊磊落落",
+    "kanaName": "らいらいらくらく",
+    "cost": "5",
+    "description": "武力と移動速度が上がる。さらに計略を発動するたびに武力と移動速度と元の武力が上がる。元の武力が上がる効果は戦闘中終了せず、消すことができない",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "6",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "気合",
+      "shortName": "気",
+      "description": "通常の戦闘で受けたダメージの一部を一定時間ごとに回復します"
+    }
+  ],
+  "kabuki": "3",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=6f776d7a6929860855a71525011b3318",
+    "gameWiki": "https://eiketsudb.com/card/shi-le/"
+  }
+}

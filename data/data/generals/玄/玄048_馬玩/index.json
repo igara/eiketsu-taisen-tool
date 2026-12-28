@@ -19,10 +19,10 @@
   "cost": "2.5",
   "unitType": "弓兵",
   "strat": {
-    "name": "遠弓戦法",
-    "kanaName": "えんきゅうせんぽう",
-    "cost": "3",
-    "description": "武力と射程距離が上がる",
+    "name": "野襲の遠弓",
+    "kanaName": "やしゅうのえんきゅう",
+    "cost": "4",
+    "description": "武力と射程距離が上がる。さらに敵を撃破するたびに敵城にダメージを与える",
     "categories": [
       "強化"
     ],

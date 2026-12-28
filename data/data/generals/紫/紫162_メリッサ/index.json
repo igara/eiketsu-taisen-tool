@@ -1,0 +1,48 @@
+{
+  "no": "紫162",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "32553afef17d7c1c089083a1e0ce6c8c",
+  "detailImageId": "ccd0059329d19b6de21942502d00cfc5",
+  "name": "メリッサ",
+  "kanaName": "メリッサ",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "中世",
+  "cost": "1.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "魔法の花蜜",
+    "kanaName": "まほうのかみつ",
+    "cost": "5",
+    "description": "【渾身】（発動時の士気が必要士気に近いほど効果が大きい）<br>紫の味方の武力が上がり、敵の知力を下げる。一定以上武力が上がると、さらに敵の兵力を徐々に減少させる",
+    "categories": [
+      "全体強化",
+      "妨害",
+      "渾身"
+    ],
+    "time": "知力時間",
+    "range": "e69fed059e9750ea4e334d2b855b052f"
+  },
+  "power": "5",
+  "intelligentzia": "6",
+  "skill": [
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "0",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=32553afef17d7c1c089083a1e0ce6c8c",
+    "gameWiki": "https://eiketsudb.com/card/melissa/"
+  }
+}

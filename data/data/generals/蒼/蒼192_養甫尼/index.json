@@ -1,0 +1,40 @@
+{
+  "no": "蒼192",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "2afeaa9f3149986369d67835197f53da",
+  "detailImageId": "de57498a61b7814170449052449dd843",
+  "name": "養甫尼",
+  "kanaName": "ようほに",
+  "color": {
+    "name": "蒼",
+    "r": "30",
+    "g": "60",
+    "b": "160"
+  },
+  "period": "戦国",
+  "cost": "1.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "七色の折り紙",
+    "kanaName": "なないろのおりがみ",
+    "cost": "4",
+    "description": "最も武力の高い蒼の味方と次に武力の高い蒼の味方の武力が上がる。ただし効果終了時に対象の味方の武力が一定時間下がる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "d33f30c325956b1f6363fb6ab0e8f973"
+  },
+  "power": "3",
+  "intelligentzia": "4",
+  "skill": [],
+  "kabuki": "6",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=2afeaa9f3149986369d67835197f53da",
+    "gameWiki": "https://eiketsudb.com/card/youho-ni/"
+  }
+}

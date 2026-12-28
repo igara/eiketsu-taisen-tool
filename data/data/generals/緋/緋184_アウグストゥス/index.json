@@ -1,0 +1,46 @@
+{
+  "no": "緋184",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "0c7020e1faac7639ba654b860d76059d",
+  "detailImageId": "640d7503333e6d1f720a61d501202a28",
+  "name": "アウグストゥス",
+  "kanaName": "アウグストゥス",
+  "color": {
+    "name": "緋",
+    "r": "180",
+    "g": "25",
+    "b": "27"
+  },
+  "period": "古代",
+  "cost": "2.0",
+  "unitType": "槍兵",
+  "strat": {
+    "name": "勝利への近道",
+    "kanaName": "しょうりへのちかみち",
+    "cost": "5",
+    "description": "緋の味方の武力が上がる。対象の味方の武力と知力が同じ場合、さらに武力が上がる",
+    "categories": [
+      "全体強化"
+    ],
+    "time": "知力時間",
+    "range": "8321f66cceffbaf26ad51225dc717746"
+  },
+  "power": "7",
+  "intelligentzia": "7",
+  "skill": [
+    {
+      "name": "昂揚",
+      "shortName": "昂",
+      "description": "コストに応じて士気が増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "10",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=0c7020e1faac7639ba654b860d76059d",
+    "gameWiki": "https://eiketsudb.com/card/augustus/"
+  }
+}

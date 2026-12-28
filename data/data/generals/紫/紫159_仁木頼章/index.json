@@ -1,0 +1,46 @@
+{
+  "no": "紫159",
+  "appear": "第6弾-2",
+  "appearPatterns": [
+    "探索(武将): 26/12/16〜",
+    "武将獲得: 26/12/16〜"
+  ],
+  "id": "1eb1d1c518b1ab4a27f7243d858df670",
+  "detailImageId": "afff6aa11eeab47352abbd08475060c4",
+  "name": "仁木頼章",
+  "kanaName": "にっきよりあき",
+  "color": {
+    "name": "紫",
+    "r": "140",
+    "g": "0",
+    "b": "120"
+  },
+  "period": "中世",
+  "cost": "2.5",
+  "unitType": "弓兵",
+  "strat": {
+    "name": "窮地の麻痺矢",
+    "kanaName": "きゅうちのまひや",
+    "cost": "4",
+    "description": "武力が上がる。この効果は敵軍の士気が多いほど大きい。一定以上武力が上がると、さらに矢を当てている敵の移動速度を下げる",
+    "categories": [
+      "強化"
+    ],
+    "time": "知力時間",
+    "range": "db0f1158a4038d7c1a1f908c8750498d"
+  },
+  "power": "9",
+  "intelligentzia": "4",
+  "skill": [
+    {
+      "name": "技巧",
+      "shortName": "技",
+      "description": "コストに応じて流派ゲージが増加した状態で開戦します"
+    }
+  ],
+  "kabuki": "16",
+  "url": {
+    "official": "https://eiketsu-taisen.net/datalist/?s=general&c=1eb1d1c518b1ab4a27f7243d858df670",
+    "gameWiki": "https://eiketsudb.com/card/nitki-yoriaki/"
+  }
+}
